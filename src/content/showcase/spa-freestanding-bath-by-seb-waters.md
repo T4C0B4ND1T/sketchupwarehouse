@@ -1,6 +1,6 @@
 ---
 title: "Waters Baths - Spa Freestanding Bath - 1670mm"
-description: "A 1670 mm freestanding soaking tub in glossy white with flowing curves and raised ends, from UK bath maker Waters Baths, shared by Seb Waters."
+description: "A 1670 mm freestanding soaking tub in glossy white with flowing curves and raised ends, from the Waters Baths range, shared by Seb Waters."
 pubDate: 2026-11-30
 tags: ["plumbing", "bathtubs", "bathrooms", "interiors"]
 warehouseId: uff751af8-1a5f-467a-9ee9-b0717ace3b11
