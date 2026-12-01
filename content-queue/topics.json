@@ -544,7 +544,8 @@
       "keyword": "sketchup z-fighting",
       "angle": "Causes and fixes including camera clipping.",
       "slug": "sketchup-z-fighting",
-      "beat": "fix-it"
+      "beat": "fix-it",
+      "post": "sketchup-z-fighting"
     },
     {
       "id": "speckle-for-sketchup-sharing-models-with-revit-rhino-and-grasshopper",
