@@ -78,8 +78,9 @@ jobs:
           ENGINE: ${{ vars.ARTICLE_ENGINE || 'claude-code' }}
           # Claude Code can run on Vercel AI Gateway (AI_GATEWAY_API_KEY, its monthly free
           # credit) or the Claude subscription (CLAUDE_CODE_OAUTH_TOKEN). The work is split
-          # between them by GATEWAY_DAYS below. AI_PROVIDER=anthropic skips the gateway.
-          HAS_GATEWAY: ${{ secrets.AI_GATEWAY_API_KEY != '' && vars.AI_PROVIDER != 'anthropic' }}
+          # between them by GATEWAY_DAYS below. The gateway is off unless AI_PROVIDER=gateway:
+          # Vercel's free credit doesn't cover any chat model (Dec 2026), so it never wrote an article.
+          HAS_GATEWAY: ${{ secrets.AI_GATEWAY_API_KEY != '' && vars.AI_PROVIDER == 'gateway' }}
           HAS_SUBSCRIPTION: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' }}
           # Weekdays whose scheduled article is written on the gateway (UTC, comma-separated).
           GATEWAY_DAYS: ${{ vars.GATEWAY_DAYS || 'mon,wed' }}
@@ -184,8 +185,8 @@ jobs:
         id: gen
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          # API engine: used instead of ANTHROPIC_API_KEY when set (and AI_PROVIDER isn't "anthropic").
-          AI_GATEWAY_API_KEY: ${{ vars.AI_PROVIDER != 'anthropic' && secrets.AI_GATEWAY_API_KEY || '' }}
+          # API engine: used instead of ANTHROPIC_API_KEY when set and AI_PROVIDER is "gateway".
+          AI_GATEWAY_API_KEY: ${{ vars.AI_PROVIDER == 'gateway' && secrets.AI_GATEWAY_API_KEY || '' }}
           CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
           CLAUDE_EFFORT: ${{ vars.CLAUDE_EFFORT }}
           REQUEST_TOPIC: ${{ inputs.topic }}
