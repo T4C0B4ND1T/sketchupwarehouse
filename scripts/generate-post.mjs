@@ -256,7 +256,8 @@ title: "<compelling, specific, <= 70 chars, includes the main keyword>"
 description: "<meta description, 140–160 chars>"
 category: <one of: ${CATEGORIES.join(', ')}>
 tags: [<3–6 short lowercase tags>]
-coverScene: <the cover image as one valid JSON object on a single line, see "Cover image" below>
+coverScene: <either this: the cover model as one valid JSON object on a single line, see "Cover image" below>
+imageQuery: "<or this instead of coverScene: a specific stock-photo search, see "Cover image" below>"
 sources:
   - title: "<source title>"
     url: "<source url you actually used>"
@@ -293,23 +294,22 @@ function userPrompt(topic) {
 
 // Covers already on the site, so a new cover doesn't repeat one.
 function recentCovers() {
-  if (!fs.existsSync(SCENES_DIR)) return '';
-  const alts = fs
-    .readdirSync(SCENES_DIR)
-    .filter((f) => f.endsWith('.json'))
+  const lines = fs
+    .readdirSync(POSTS_DIR)
+    .filter((f) => f.endsWith('.md'))
     .map((f) => {
-      try {
-        return JSON.parse(fs.readFileSync(path.join(SCENES_DIR, f), 'utf8')).alt;
-      } catch {
-        return null;
-      }
+      const fm = fs.readFileSync(path.join(POSTS_DIR, f), 'utf8').match(/^---\n([\s\S]*?)\n---/);
+      const data = fm ? YAML.parse(fm[1]) : {};
+      if (data.cover?.kind === 'render') return `- model: ${data.cover.alt}`;
+      if (data.cover?.pexelsId && data.imageQuery) return `- photo search: "${data.imageQuery}"`;
+      return null;
     })
     .filter(Boolean);
-  if (!alts.length) return '';
+  if (!lines.length) return '';
   return `
 
-Cover images already on the site (make yours picture this article's own subject and look clearly different from these):
-${alts.map((a) => `- ${a}`).join('\n')}`;
+Covers already on the site (yours must picture this article's own subject and look clearly different from these):
+${lines.join('\n')}`;
 }
 
 function articlePrompt(topic) {
@@ -469,9 +469,11 @@ function savePost(raw, topic, published) {
   if (taken.has(slug)) throw new Error(`Slug collision: ${slug}`);
 
   // The cover scene is saved beside the post; scripts/render-covers.mjs draws it.
+  const query = typeof data.imageQuery === 'string' ? data.imageQuery.trim().slice(0, 80) : '';
   const cover = data.coverScene === undefined ? { ok: false, errors: ['no coverScene in the draft'] } : validateScene(data.coverScene);
-  if (!cover.ok) {
-    const msg = `Cover scene skipped (${cover.errors.slice(0, 3).join('; ')}); the article publishes without a cover image.`;
+  if (query && !cover.ok) post.imageQuery = query;
+  if (!cover.ok && data.coverScene !== undefined || !cover.ok && !query) {
+    const msg = `Cover scene skipped (${cover.errors.slice(0, 3).join('; ')}); ${query ? 'using a stock photo instead.' : 'the article publishes without a cover image.'}`;
     console.error(`[cover] ${msg}`);
     if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `\n${msg}\n`);
   }

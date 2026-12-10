@@ -112,7 +112,13 @@ function safeParse(s, errors) {
 }
 
 // Brief for the writer, embedded in the article prompt.
-export const SCENE_GUIDE = `coverScene is the article's cover image, rendered as a SketchUp-style model (white sky gradient, black edges, red/green/blue axes, sun shadows). Model the article's actual subject so a reader can tell the topic from the image alone: the stair, roof or kitchen the tutorial builds; the laptop, mouse or workstation a hardware guide reviews; the wall, window or component a technique works on (selected parts drawn in SketchUp's selection blue); a rendering scene for renderer articles; a symbolic object for news (gift box for a sale, hourglass for end of support). Never a generic house unless the article is about houses or roofs. No text, logos or people.
+export const SCENE_GUIDE = `Every article needs a cover that a reader can match to its topic at a glance. Give exactly one of these two front matter fields:
+
+1. coverScene (preferred when the subject is a physical thing you can model): the cover is rendered as a SketchUp-style model (sky gradient, black edges, red/green/blue axes, sun shadows). Use it for modeling tutorials and techniques (the stair, roof, kitchen or component the article builds, selected parts in SketchUp's selection blue), hardware guides (the laptop, mouse or workstation), and rendering or lighting setups (the scene being lit). Never a generic house unless the article is about houses or roofs. No text, logos or people.
+
+2. imageQuery (for articles about software, workflows, business or news where a photo of real work fits better): a 3–7 word stock-photo search naming the specific activity or object in this article, e.g. "designer comparing renders on two monitors", "woodworker measuring cabinet door", "laptop software update progress screen". Avoid stock clichés that fit any article: no hard hats, blueprints or "architect reviewing floor plans", and don't reuse a query listed under existing covers below. No brand names or logos.
+
+coverScene format: one JSON object. Units are inches, Z is up, the model sits on the ground at z=0 near the origin.
 
 Format: one JSON object. Units are inches, Z is up, the model sits on the ground at z=0 near the origin.
 {"alt":"<what the image shows, 10–25 words>","view":{"azimuth":35,"elevation":16},"axes":true,"objects":[...]}

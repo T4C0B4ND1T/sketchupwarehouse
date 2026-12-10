@@ -150,13 +150,15 @@ When the model is also live on 3D Warehouse, add its page link as `warehouseUrl`
 
 ## Cover images
 
-Each article's cover is a SketchUp-style render of what the article is about: the stair a tutorial builds, the laptop a buying guide reviews, the window component a technique works on. It appears under the article header, on the article's card in lists, and as its social preview image.
+Every cover has to tell a reader the topic at a glance. The writer picks one of two kinds per article:
 
-- **How it works:** the writer adds a `coverScene` (a small JSON model: boxes, extrusions, cylinders, faces and lines, in inches with Z up) to each draft. *Generate article* saves it as `src/content/posts/scenes/<slug>.json`, and `scripts/render-covers.mjs` draws it with three.js in headless Chromium (sky, ground, black edges, red/green/blue axes, sun shadows) into `src/content/posts/images/<slug>.jpg`. The format is documented in `scripts/lib/cover-scene.mjs`.
-- **If a scene is missing or invalid,** the article still publishes, without a cover, and the run summary says why. Add or fix the scene file and run *Actions → Render cover images*.
-- **Change a cover:** edit the post's scene file and run *Render cover images* with its slug, or upload your own image in **/admin** (an uploaded cover is never overwritten unless you run the workflow for that slug).
-- **Preview locally:** `npm run covers -- --out /tmp/covers --slug <slug>` renders without touching posts. Needs `npx playwright install chromium` once, or `CHROMIUM_PATH`.
-- `scripts/add-images.mjs` (Pexels stock photos) is kept for manual use only and skips posts that have a scene.
+- **A SketchUp-style render** (`coverScene`) for anything that can be modeled: the stair a tutorial builds, the laptop a buying guide reviews, the window component a technique works on, the room a lighting article lights. *Generate article* saves the scene as `src/content/posts/scenes/<slug>.json`, and `scripts/render-covers.mjs` draws it with three.js in headless Chromium (sky, ground, black edges, red/green/blue axes, sun shadows) into `src/content/posts/images/<slug>.jpg`. The format is documented in `scripts/lib/cover-scene.mjs`.
+- **A stock photo** (`imageQuery`) for software, workflow, business and news articles where a photo of real work fits better. `scripts/add-images.mjs` searches [Pexels](https://www.pexels.com) (free for commercial use, credited on the article) with that specific search, never reuses a photo, and skips stock clichés such as hard hats and blueprints. Needs the `PEXELS_API_KEY` secret ([free key](https://www.pexels.com/api/)).
+
+The writer sees every existing cover (scene descriptions and photo searches) so it doesn't repeat one. If a cover can't be made, the article still publishes without one and the run summary says why.
+
+- **Change a cover:** edit the post's scene file, or its `imageQuery` after clearing `cover`, and run *Actions → Render cover images* (with the slug to replace an existing render). You can also upload your own image in **/admin**; an uploaded cover is never overwritten unless you name its slug.
+- **Preview a render locally:** `npm run covers -- --out /tmp/covers --slug <slug>` renders without touching posts. Needs `npx playwright install chromium` once, or `CHROMIUM_PATH`.
 
 ## Ad zones
 

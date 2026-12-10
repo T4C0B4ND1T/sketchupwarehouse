@@ -1,5 +1,7 @@
 name: Render cover images
 
+# Also fetches Pexels photos for articles that use a photo search instead of a scene.
+
 # Run by hand to (re)draw article covers from their scenes in
 # src/content/posts/scenes/. New articles get theirs automatically in
 # "Generate article". Leave "slugs" empty to render every post whose cover
@@ -49,6 +51,12 @@ jobs:
           ARGS=""
           if [ -n "$SLUGS" ]; then ARGS="--slug $SLUGS"; elif [ "$ALL" = "true" ]; then ARGS="--all"; fi
           node scripts/render-covers.mjs $ARGS --strict
+
+      - name: Fetch cover photos
+        # Articles that use a stock photo search (imageQuery) instead of a scene.
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+        run: node scripts/add-images.mjs
 
       - name: Verify the site still builds
         run: npm run build
