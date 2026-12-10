@@ -70,7 +70,8 @@ async function main() {
   fs.mkdirSync(IMAGES_DIR, { recursive: true });
 
   let added = 0;
-  for (const post of posts.filter((p) => !p.data.cover)) {
+  const hasScene = (slug) => fs.existsSync(path.join(POSTS_DIR, 'scenes', `${slug}.json`));
+  for (const post of posts.filter((p) => !p.data.cover && !hasScene(p.slug))) {
     const query = post.data.imageQuery || CATEGORY_QUERIES[post.data.category] || 'architecture design';
     const photos = await search(query);
     // Prefer genuinely wide photos that no other post uses.

@@ -25,10 +25,8 @@ sources:
     url: https://forums.sketchup.com/t/mouse-issues-orbit-pan-with-scroll-wheel/141202
 cover:
   src: ./images/best-mouse-for-sketchup.jpg
-  alt: A wireless mouse and laptop placed on a polished wooden desk, perfect for office and remote work setup.
-  credit: Helena Lopes
-  creditUrl: https://www.pexels.com/photo/black-wireless-computer-mouse-beside-macbook-pro-7151696/
-  pexelsId: 7151696
+  alt: A three-button mouse with a scroll wheel next to a round 3D mouse puck on a desk mat, modeled in SketchUp
+  kind: render
 ---
 
 The best mouse for SketchUp is a three-button mouse with a scroll wheel that clicks, because SketchUp's navigation is built around that middle button. Past that, it is mostly about comfort and a wheel you can press without it scrolling. A 3D mouse is a genuine extra, not a requirement.

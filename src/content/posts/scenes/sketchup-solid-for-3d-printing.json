@@ -1,0 +1,159 @@
+{
+ "alt": "A 3D printer modeled in SketchUp printing a small solid house model on its build plate",
+ "view": {
+  "azimuth": 30,
+  "elevation": 16
+ },
+ "objects": [
+  {
+   "type": "box",
+   "size": [
+    22,
+    22,
+    3
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "color": "#2b2d30"
+  },
+  {
+   "type": "box",
+   "size": [
+    1.6,
+    1.6,
+    22
+   ],
+   "at": [
+    1,
+    10.2,
+    3
+   ],
+   "color": "#1c1c1c"
+  },
+  {
+   "type": "box",
+   "size": [
+    1.6,
+    1.6,
+    22
+   ],
+   "at": [
+    19.4,
+    10.2,
+    3
+   ],
+   "color": "#1c1c1c"
+  },
+  {
+   "type": "box",
+   "size": [
+    20,
+    1.6,
+    1.6
+   ],
+   "at": [
+    1,
+    10.2,
+    25
+   ],
+   "color": "#1c1c1c"
+  },
+  {
+   "type": "box",
+   "size": [
+    18,
+    18,
+    0.6
+   ],
+   "at": [
+    2,
+    2,
+    3.4
+   ],
+   "color": "#e2e2e2"
+  },
+  {
+   "type": "box",
+   "size": [
+    16,
+    1.4,
+    1.4
+   ],
+   "at": [
+    3,
+    10.3,
+    16
+   ],
+   "color": "#9aa3ab"
+  },
+  {
+   "type": "box",
+   "size": [
+    3,
+    3,
+    3.5
+   ],
+   "at": [
+    9.5,
+    9.5,
+    14.5
+   ],
+   "color": "#e07b39"
+  },
+  {
+   "type": "cylinder",
+   "radius": 0.5,
+   "height": 1.4,
+   "at": [
+    11,
+    11,
+    13.1
+   ],
+   "color": "#9aa3ab",
+   "radiusTop": 0.15,
+   "segments": 12
+  },
+  {
+   "type": "box",
+   "size": [
+    6,
+    5,
+    4
+   ],
+   "at": [
+    8,
+    7.5,
+    4
+   ],
+   "color": "#e07b39"
+  },
+  {
+   "type": "prism",
+   "plane": "yz",
+   "points": [
+    [
+     7.2,
+     8
+    ],
+    [
+     12.8,
+     8
+    ],
+    [
+     10,
+     10.5
+    ]
+   ],
+   "height": 6.6,
+   "at": [
+    7.7,
+    0,
+    0
+   ],
+   "color": "#e07b39"
+  }
+ ]
+}

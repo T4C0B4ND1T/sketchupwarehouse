@@ -1,0 +1,221 @@
+{
+ "alt": "A modern flat-roofed SketchUp villa with glass walls, a pool and trees, ready to render in Enscape",
+ "view": {
+  "azimuth": 34,
+  "elevation": 14
+ },
+ "axes": false,
+ "objects": [
+  {
+   "type": "box",
+   "size": [
+    300,
+    200,
+    2
+   ],
+   "at": [
+    0,
+    -120,
+    0
+   ],
+   "color": "#ddd8cc",
+   "edges": false
+  },
+  {
+   "type": "box",
+   "size": [
+    200,
+    120,
+    108
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "color": "#fbfbf8"
+  },
+  {
+   "type": "box",
+   "size": [
+    140,
+    110,
+    96
+   ],
+   "at": [
+    40,
+    10,
+    108
+   ],
+   "color": "#fbfbf8"
+  },
+  {
+   "type": "box",
+   "size": [
+    220,
+    140,
+    8
+   ],
+   "at": [
+    -10,
+    -10,
+    108
+   ],
+   "color": "#d8d8d8"
+  },
+  {
+   "type": "box",
+   "size": [
+    160,
+    130,
+    8
+   ],
+   "at": [
+    30,
+    0,
+    204
+   ],
+   "color": "#d8d8d8"
+  },
+  {
+   "type": "face",
+   "points": [
+    [
+     20,
+     -0.2,
+     0
+    ],
+    [
+     180,
+     -0.2,
+     0
+    ],
+    [
+     180,
+     -0.2,
+     100
+    ],
+    [
+     20,
+     -0.2,
+     100
+    ]
+   ],
+   "color": "#7fa9c9",
+   "opacity": 0.7
+  },
+  {
+   "type": "face",
+   "points": [
+    [
+     50,
+     9.8,
+     112
+    ],
+    [
+     170,
+     9.8,
+     112
+    ],
+    [
+     170,
+     9.8,
+     200
+    ],
+    [
+     50,
+     9.8,
+     200
+    ]
+   ],
+   "color": "#7fa9c9",
+   "opacity": 0.7
+  },
+  {
+   "type": "box",
+   "size": [
+    180,
+    70,
+    2
+   ],
+   "at": [
+    10,
+    -100,
+    2
+   ],
+   "color": "#6fa8d6",
+   "edges": true
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 99,
+   "at": [
+    -50,
+    40,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 66,
+   "at": [
+    -50,
+    40,
+    145.20000000000002
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 117,
+   "at": [
+    250,
+    60,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "cylinder",
+   "radius": 45,
+   "height": 195,
+   "at": [
+    250,
+    60,
+    65
+   ],
+   "color": "#4d7a3a",
+   "radiusTop": 0.5,
+   "segments": 12
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 90,
+   "at": [
+    270,
+    -60,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 60,
+   "at": [
+    270,
+    -60,
+    132
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  }
+ ]
+}

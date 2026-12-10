@@ -39,9 +39,11 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import Anthropic from '@anthropic-ai/sdk';
 import YAML from 'yaml';
+import { SCENE_GUIDE, validateScene } from './lib/cover-scene.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const POSTS_DIR = path.join(root, 'src/content/posts');
+const SCENES_DIR = path.join(POSTS_DIR, 'scenes');
 const QUEUE_FILE = path.join(root, 'content-queue/topics.json');
 const AUTHORS = JSON.parse(fs.readFileSync(path.join(root, 'src/data/authors.json'), 'utf8')).authors;
 const BEATS = AUTHORS.flatMap((a) => a.beats.map((b) => ({ ...b, author: a.id })));
@@ -254,13 +256,17 @@ title: "<compelling, specific, <= 70 chars, includes the main keyword>"
 description: "<meta description, 140–160 chars>"
 category: <one of: ${CATEGORIES.join(', ')}>
 tags: [<3–6 short lowercase tags>]
-imageQuery: "<3–6 word stock-photo search for a real-world scene that fits the article, e.g. 'architect reviewing floor plans', 'woodworking workshop table saw', 'modern kitchen interior'. No brand names, logos or software screenshots.>"
+coverScene: <the cover image as one valid JSON object on a single line, see "Cover image" below>
 sources:
   - title: "<source title>"
     url: "<source url you actually used>"
 ---
 
-<markdown body>`;
+<markdown body>
+
+## Cover image
+
+${SCENE_GUIDE}`;
 
 // The byline's voice, layered on top of the house standards above.
 function personaPrompt(topic) {
@@ -282,7 +288,28 @@ ${author.name} is a pen name, not a real person, and readers are told so. Opinio
 }
 
 function userPrompt(topic) {
-  return articlePrompt(topic) + personaPrompt(topic);
+  return articlePrompt(topic) + personaPrompt(topic) + recentCovers();
+}
+
+// Covers already on the site, so a new cover doesn't repeat one.
+function recentCovers() {
+  if (!fs.existsSync(SCENES_DIR)) return '';
+  const alts = fs
+    .readdirSync(SCENES_DIR)
+    .filter((f) => f.endsWith('.json'))
+    .map((f) => {
+      try {
+        return JSON.parse(fs.readFileSync(path.join(SCENES_DIR, f), 'utf8')).alt;
+      } catch {
+        return null;
+      }
+    })
+    .filter(Boolean);
+  if (!alts.length) return '';
+  return `
+
+Cover images already on the site (make yours picture this article's own subject and look clearly different from these):
+${alts.map((a) => `- ${a}`).join('\n')}`;
 }
 
 function articlePrompt(topic) {
@@ -433,7 +460,6 @@ function savePost(raw, topic, published) {
     aiAssisted: true,
     ...bylineFor(topic, newsMode ? 'news' : topic.category || data.category),
     ...(fromQueue(topic) ? { topicId: topic.id } : {}),
-    ...(typeof data.imageQuery === 'string' && data.imageQuery.trim() ? { imageQuery: data.imageQuery.trim().slice(0, 80) } : {}),
     sources: data.sources.slice(0, 8),
   };
 
@@ -441,6 +467,14 @@ function savePost(raw, topic, published) {
   const taken = new Set(published.map((p) => p.slug));
   if (taken.has(slug)) slug = `${slug}-${today}`;
   if (taken.has(slug)) throw new Error(`Slug collision: ${slug}`);
+
+  // The cover scene is saved beside the post; scripts/render-covers.mjs draws it.
+  const cover = data.coverScene === undefined ? { ok: false, errors: ['no coverScene in the draft'] } : validateScene(data.coverScene);
+  if (!cover.ok) {
+    const msg = `Cover scene skipped (${cover.errors.slice(0, 3).join('; ')}); the article publishes without a cover image.`;
+    console.error(`[cover] ${msg}`);
+    if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `\n${msg}\n`);
+  }
 
   const file = path.join(POSTS_DIR, `${slug}.md`);
   const md = toMarkdown(post, body);
@@ -450,7 +484,14 @@ function savePost(raw, topic, published) {
     fs.writeFileSync(file, md);
   }
   console.error(`[done] ${dryRun ? '(dry run) ' : ''}${path.relative(root, file)} — ${words} words`);
-  if (dryRun) return;
+  if (dryRun) {
+    if (cover.ok) console.error(`[cover] ${cover.scene.objects.length} objects: ${cover.scene.alt}`);
+    return;
+  }
+  if (cover.ok) {
+    fs.mkdirSync(SCENES_DIR, { recursive: true });
+    fs.writeFileSync(path.join(SCENES_DIR, `${slug}.json`), `${JSON.stringify(cover.scene, null, 1)}\n`);
+  }
   if (fromQueue(topic)) markTopicWritten(topic, slug);
   fs.mkdirSync(JOB_DIR, { recursive: true });
   fs.writeFileSync(PR_FILE, reviewSummary(post, slug, words, topic));

@@ -1,0 +1,159 @@
+{
+ "alt": "A SketchUp building exploded into stacked floors, each floor colored by its own tag",
+ "view": {
+  "azimuth": 32,
+  "elevation": 18
+ },
+ "objects": [
+  {
+   "type": "box",
+   "size": [
+    240,
+    160,
+    10
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "color": "#9aa5b1"
+  },
+  {
+   "type": "box",
+   "size": [
+    240,
+    160,
+    100
+   ],
+   "at": [
+    0,
+    0,
+    40
+   ],
+   "color": "#e8b04b",
+   "opacity": 0.95
+  },
+  {
+   "type": "box",
+   "size": [
+    240,
+    160,
+    10
+   ],
+   "at": [
+    0,
+    0,
+    170
+   ],
+   "color": "#9aa5b1"
+  },
+  {
+   "type": "box",
+   "size": [
+    240,
+    160,
+    100
+   ],
+   "at": [
+    0,
+    0,
+    210
+   ],
+   "color": "#5fa0d0"
+  },
+  {
+   "type": "prism",
+   "plane": "yz",
+   "points": [
+    [
+     -8,
+     340
+    ],
+    [
+     168,
+     340
+    ],
+    [
+     80,
+     410
+    ]
+   ],
+   "height": 256,
+   "at": [
+    -8,
+    0,
+    0
+   ],
+   "color": "#c0584a"
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     0,
+     0,
+     140
+    ],
+    [
+     0,
+     0,
+     170
+    ]
+   ],
+   "color": "#2b2d30",
+   "dashed": true
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     240,
+     0,
+     140
+    ],
+    [
+     240,
+     0,
+     170
+    ]
+   ],
+   "color": "#2b2d30",
+   "dashed": true
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     0,
+     0,
+     310
+    ],
+    [
+     0,
+     0,
+     340
+    ]
+   ],
+   "color": "#2b2d30",
+   "dashed": true
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     240,
+     0,
+     310
+    ],
+    [
+     240,
+     0,
+     340
+    ]
+   ],
+   "color": "#2b2d30",
+   "dashed": true
+  }
+ ]
+}

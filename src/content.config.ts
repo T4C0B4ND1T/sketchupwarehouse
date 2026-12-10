@@ -31,6 +31,8 @@ const posts = defineCollection({
         credit: z.string().optional(),
         creditUrl: z.string().url().optional(),
         pexelsId: z.number().optional(),
+        // 'render': drawn by scripts/render-covers.mjs from scenes/<slug>.json
+        kind: z.enum(['photo', 'render']).optional(),
       })
       .optional(),
   }),

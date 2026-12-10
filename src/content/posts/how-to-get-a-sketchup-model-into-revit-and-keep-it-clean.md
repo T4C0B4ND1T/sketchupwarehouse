@@ -1,6 +1,6 @@
 ---
-title: 'SketchUp to Revit: Import, Link and Keep Your Model Clean'
-description: 'Learn how to get a SketchUp model into Revit: import vs link, SKP vs IFC vs DWG, what survives, clean-up steps, and when to rebuild natively.'
+title: "SketchUp to Revit: Import, Link and Keep Your Model Clean"
+description: "Learn how to get a SketchUp model into Revit: import vs link, SKP vs IFC vs DWG, what survives, clean-up steps, and when to rebuild natively."
 pubDate: 2026-09-30
 category: workflows
 tags:
@@ -12,11 +12,9 @@ tags:
   - bim
 draft: false
 cover:
-  src: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0zEM704lD4V5WEgbrd7wZcwFievYFr-KGv4OU4Bp_vVruQZvyu8kpoeE&s=10
-  alt: Architect with helmet presenting building blueprints on screen in modern office environment.
-  credit: Gustavo Fring
-  creditUrl: https://www.pexels.com/photo/man-presenting-on-screen-6285129/
-  pexelsId: 6285129
+  src: ./images/how-to-get-a-sketchup-model-into-revit-and-keep-it-clean.jpg
+  alt: A clean multi-story SketchUp building with stacked floor slabs, a column grid and glass walls, ready to bring into Revit
+  kind: render
 sources:
   - title: Exporting SketchUp Files to Revit (SketchUp Help Center)
     url: https://help.sketchup.com/en/revit-interoperability/sketchup-to-revit

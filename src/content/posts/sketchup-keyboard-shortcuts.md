@@ -23,10 +23,8 @@ sources:
     url: https://help.sketchup.com/en/sketchup/shortcuts
 cover:
   src: ./images/sketchup-keyboard-shortcuts.jpg
-  alt: Architect focused on digital design at dual monitors in a modern workspace.
-  credit: Thirdman
-  creditUrl: https://www.pexels.com/photo/close-up-photo-of-person-using-computer-5582591/
-  pexelsId: 5582591
+  alt: A keyboard modeled in SketchUp with the most useful SketchUp shortcut keys and the spacebar highlighted in orange
+  kind: render
 ---
 
 SketchUp ships with single-key shortcuts for its core tools, and most of them are worth learning in your first week: <kbd>L</kbd> for Line, <kbd>R</kbd> for Rectangle, <kbd>P</kbd> for Push/Pull, <kbd>M</kbd> for Move. For everything else, you can assign your own keys in Preferences. The steps are almost the same on Windows and Mac.

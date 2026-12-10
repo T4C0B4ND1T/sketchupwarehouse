@@ -28,10 +28,8 @@ sources:
     url: https://lumion.com/requirements
 cover:
   src: ./images/best-rendering-software-for-sketchup.jpg
-  alt: A woman reviews architectural floor plans on a table with a tablet in a modern workspace.
-  credit: Gerzon Piñata
-  creditUrl: https://www.pexels.com/photo/high-angle-shot-of-woman-pointing-on-a-layout-plan-9511863/
-  pexelsId: 9511863
+  alt: A SketchUp interior scene of a living room lit through a large window, the kind of model people render in V-Ray, Enscape or D5
+  kind: render
 ---
 
 There is no single best rendering software for SketchUp. The right pick depends on whether you need fast walkthroughs for clients or physically accurate stills, and on what you can spend. Real-time tools (Enscape, D5, Twinmotion, Lumion) trade some accuracy for speed. Offline or hybrid engines (V-Ray, Thea) give you more control and more waiting.

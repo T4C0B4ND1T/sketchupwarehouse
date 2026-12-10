@@ -1,0 +1,255 @@
+{
+ "alt": "An hourglass with most of its sand run out next to a laptop, modeled in SketchUp, for a version reaching end of support",
+ "view": {
+  "azimuth": 20,
+  "elevation": 14
+ },
+ "axes": false,
+ "objects": [
+  {
+   "type": "box",
+   "size": [
+    14,
+    9.5,
+    0.7
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "color": "#8f969d"
+  },
+  {
+   "type": "face",
+   "points": [
+    [
+     1,
+     1.2,
+     0.71
+    ],
+    [
+     13,
+     1.2,
+     0.71
+    ],
+    [
+     13,
+     5.2250000000000005,
+     0.71
+    ],
+    [
+     1,
+     5.2250000000000005,
+     0.71
+    ]
+   ],
+   "color": "#2b2d30"
+  },
+  {
+   "type": "face",
+   "points": [
+    [
+     4.8999999999999995,
+     5.89,
+     0.71
+    ],
+    [
+     9.1,
+     5.89,
+     0.71
+    ],
+    [
+     9.1,
+     8.55,
+     0.71
+    ],
+    [
+     4.8999999999999995,
+     8.55,
+     0.71
+    ]
+   ],
+   "color": "#c4c9ce"
+  },
+  {
+   "type": "prism",
+   "plane": "yz",
+   "points": [
+    [
+     9.5,
+     0.7
+    ],
+    [
+     9.8,
+     0.7
+    ],
+    [
+     12.13584188205025,
+     9.417480582258841
+    ],
+    [
+     11.83584188205025,
+     9.417480582258841
+    ]
+   ],
+   "height": 14,
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "color": "#8f969d"
+  },
+  {
+   "type": "face",
+   "points": [
+    [
+     0.6,
+     9.58699513574706,
+     1.279555495773441
+    ],
+    [
+     13.4,
+     9.58699513574706,
+     1.279555495773441
+    ],
+    [
+     13.4,
+     11.638136068184536,
+     8.934517669114307
+    ],
+    [
+     0.6,
+     11.638136068184536,
+     8.934517669114307
+    ]
+   ],
+   "color": "#9cc3e4"
+  },
+  {
+   "type": "cylinder",
+   "radius": 3.4,
+   "height": 0.6,
+   "at": [
+    22,
+    5,
+    0
+   ],
+   "color": "#7b5434"
+  },
+  {
+   "type": "cylinder",
+   "radius": 3.4,
+   "height": 0.6,
+   "at": [
+    22,
+    5,
+    12.4
+   ],
+   "color": "#7b5434"
+  },
+  {
+   "type": "cylinder",
+   "radius": 0.25,
+   "height": 11.8,
+   "at": [
+    19.45,
+    2.45,
+    0.6
+   ],
+   "color": "#7b5434",
+   "segments": 8
+  },
+  {
+   "type": "cylinder",
+   "radius": 0.25,
+   "height": 11.8,
+   "at": [
+    24.55,
+    2.45,
+    0.6
+   ],
+   "color": "#7b5434",
+   "segments": 8
+  },
+  {
+   "type": "cylinder",
+   "radius": 0.25,
+   "height": 11.8,
+   "at": [
+    19.45,
+    7.55,
+    0.6
+   ],
+   "color": "#7b5434",
+   "segments": 8
+  },
+  {
+   "type": "cylinder",
+   "radius": 0.25,
+   "height": 11.8,
+   "at": [
+    24.55,
+    7.55,
+    0.6
+   ],
+   "color": "#7b5434",
+   "segments": 8
+  },
+  {
+   "type": "cylinder",
+   "radius": 2.8,
+   "height": 5.6,
+   "at": [
+    22,
+    5,
+    0.6
+   ],
+   "color": "#cfe3f0",
+   "radiusTop": 0.3,
+   "opacity": 0.4,
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 0.3,
+   "height": 5.6,
+   "at": [
+    22,
+    5,
+    6.2
+   ],
+   "color": "#cfe3f0",
+   "radiusTop": 2.8,
+   "opacity": 0.4,
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 2.5,
+   "height": 2.2,
+   "at": [
+    22,
+    5,
+    0.6
+   ],
+   "color": "#c9a978",
+   "radiusTop": 1.4,
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 0.7,
+   "height": 0.7,
+   "at": [
+    22,
+    5,
+    9.6
+   ],
+   "color": "#c9a978",
+   "radiusTop": 1.5,
+   "edges": false
+  }
+ ]
+}

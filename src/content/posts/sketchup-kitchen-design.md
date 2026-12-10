@@ -27,10 +27,8 @@ sources:
     url: https://help.sketchup.com/en/sketchup/interacting-dynamic-components
 cover:
   src: ./images/sketchup-kitchen-design.jpg
-  alt: Stylish empty kitchen with wooden cabinets and large windows.
-  credit: Max Vakhtbovych
-  creditUrl: https://www.pexels.com/photo/brown-and-white-counter-in-the-kitchen-8146322/
-  pexelsId: 8146322
+  alt: A SketchUp kitchen model with base and wall cabinets, a countertop, a sink, a range and a tall refrigerator
+  kind: render
 ---
 
 Most people model a kitchen by drawing the whole room as one pile of loose edges and faces, then fight it every time a client moves a cabinet. The fix is to build one cabinet properly, make it a component, and let copies do the work. This tutorial walks through that approach, then adds dynamic components and appliances from 3D Warehouse.

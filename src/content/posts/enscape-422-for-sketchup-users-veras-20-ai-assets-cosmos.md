@@ -25,10 +25,8 @@ sources:
     url: https://help.sketchup.com/en/release-notes/sketchup-desktop-20270
 cover:
   src: ./images/enscape-422-for-sketchup-users-veras-20-ai-assets-cosmos.jpg
-  alt: Two professionals discussing a 3D architectural design on a laptop in a modern office.
-  credit: Grove Brands
-  creditUrl: https://www.pexels.com/photo/men-sitting-at-a-table-and-looking-at-a-laptop-displaying-a-3d-project-of-a-house-15764095/
-  pexelsId: 15764095
+  alt: A modern flat-roofed SketchUp villa with glass walls, a pool and trees, ready to render in Enscape
+  kind: render
 ---
 
 Chaos released Enscape 4.22 on November 4, 2026. The headline changes are Veras 2.0 built into Enscape, a beta tool that generates a 3D asset from a reference image, a beta AI assistant, and image-based search in the Chaos Cosmos library. None of it is SketchUp-specific, but SketchUp is one of Enscape's host applications, so it all lands in your viewport.

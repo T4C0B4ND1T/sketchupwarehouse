@@ -26,10 +26,8 @@ sources:
     url: https://help.sketchup.com/en/sketchup-copy-along
 cover:
   src: ./images/sketchup-202703-update-copy-along-dwg-and-layout-fixes.jpg
-  alt: A focused architect working on building designs using a laptop in a modern office setting.
-  credit: Thirdman
-  creditUrl: https://www.pexels.com/photo/close-up-photo-of-female-architect-using-laptop-5582862/
-  pexelsId: 5582862
+  alt: Seven chair blocks copied along a curved dashed path in SketchUp, the first one selected, showing the Copy Along procedure
+  kind: render
 ---
 
 Trimble shipped SketchUp Desktop 2027.0.3 on December 2, 2026 (build 27.0.299 for both Windows 64-bit and Mac 64-bit). It is a bug-fix release, not a feature release, and the biggest fixes land on Copy Along, DWG import, Dynamic Components and LayOut. If you use any of those on live projects, update. If you don't, it can wait for a quiet day.

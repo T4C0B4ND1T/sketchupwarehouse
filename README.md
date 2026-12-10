@@ -148,14 +148,15 @@ The `/components/` library lists free SketchUp models to download. Each one is t
 
 When the model is also live on 3D Warehouse, add its page link as `warehouseUrl` and the page shows a "View on 3D Warehouse" button. Set `draft: true` to hold a component back.
 
-## Cover photos
+## Cover images
 
-Each article gets a free stock photo from [Pexels](https://www.pexels.com). The photo appears under the article header, on the article's card in lists, and as its social preview image. Pexels photos are free for commercial use. Each photo is credited to its photographer, and the About page credits Pexels.
+Each article's cover is a SketchUp-style render of what the article is about: the stair a tutorial builds, the laptop a buying guide reviews, the window component a technique works on. It appears under the article header, on the article's card in lists, and as its social preview image.
 
-- **Setup:** create a free API key at [pexels.com/api](https://www.pexels.com/api/). Add it under *Settings → Secrets and variables → Actions → Secrets* as `PEXELS_API_KEY`.
-- **Existing articles:** go to *Actions → Add cover photos → Run workflow*. It adds a photo to every article that doesn't have one, then redeploys.
-- **New articles:** the writer suggests an `imageQuery` for each article, and *Generate article* fetches the photo automatically. If the key isn't set, the article still publishes without a photo.
-- **Change a photo:** replace it in **/admin**. To get a different Pexels photo instead, clear the cover image (and edit **Photo search** if you like), then run *Add cover photos* again.
+- **How it works:** the writer adds a `coverScene` (a small JSON model: boxes, extrusions, cylinders, faces and lines, in inches with Z up) to each draft. *Generate article* saves it as `src/content/posts/scenes/<slug>.json`, and `scripts/render-covers.mjs` draws it with three.js in headless Chromium (sky, ground, black edges, red/green/blue axes, sun shadows) into `src/content/posts/images/<slug>.jpg`. The format is documented in `scripts/lib/cover-scene.mjs`.
+- **If a scene is missing or invalid,** the article still publishes, without a cover, and the run summary says why. Add or fix the scene file and run *Actions → Render cover images*.
+- **Change a cover:** edit the post's scene file and run *Render cover images* with its slug, or upload your own image in **/admin** (an uploaded cover is never overwritten unless you run the workflow for that slug).
+- **Preview locally:** `npm run covers -- --out /tmp/covers --slug <slug>` renders without touching posts. Needs `npx playwright install chromium` once, or `CHROMIUM_PATH`.
+- `scripts/add-images.mjs` (Pexels stock photos) is kept for manual use only and skips posts that have a scene.
 
 ## Ad zones
 

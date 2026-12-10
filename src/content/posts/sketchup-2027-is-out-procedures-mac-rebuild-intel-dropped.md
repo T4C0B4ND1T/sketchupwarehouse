@@ -22,10 +22,8 @@ sources:
     url: https://forums.sketchup.com/t/when-will-sketchup-2027-be-released/350044
 cover:
   src: ./images/sketchup-2027-is-out-procedures-mac-rebuild-intel-dropped.jpg
-  alt: Side view of crop elegant female estate agent looking at floor plan on computer screen and noting down details on paper in light modern office
-  credit: https://kaboompics.com/
-  creditUrl: https://www.pexels.com/photo/crop-estate-agent-working-with-computer-in-office-4491459/
-  pexelsId: 4491459
+  alt: A thin laptop next to an editable procedural column in SketchUp, selected in blue with its Follow Me path shown dashed
+  kind: render
 ---
 
 SketchUp 2027.0 is out. The official release notes are dated October 21, 2026. The headline changes are editable "Procedures" (Follow Me, Solid Tools and the new Copy Along stay adjustable after you create them), models open as tabs in one window, and a Mac app rebuilt on a new framework. The catch: it only installs on Apple silicon Macs, so Intel Mac users have to stay on SketchUp 2026.

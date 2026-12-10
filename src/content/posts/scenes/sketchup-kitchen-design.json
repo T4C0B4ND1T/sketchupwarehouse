@@ -1,0 +1,487 @@
+{
+ "alt": "A SketchUp kitchen model with base and wall cabinets, a countertop, a sink, a range and a tall refrigerator",
+ "view": {
+  "azimuth": 22,
+  "elevation": 14
+ },
+ "objects": [
+  {
+   "type": "box",
+   "size": [
+    180,
+    4,
+    108
+   ],
+   "at": [
+    0,
+    24,
+    0
+   ],
+   "color": "#efe9dc"
+  },
+  {
+   "type": "box",
+   "size": [
+    24,
+    22,
+    34.5
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "color": "#fbfbf8"
+  },
+  {
+   "type": "box",
+   "size": [
+    22,
+    0.8,
+    27
+   ],
+   "at": [
+    1,
+    -0.8,
+    5
+   ],
+   "color": "#eef0f2"
+  },
+  {
+   "type": "box",
+   "size": [
+    0.8,
+    0.8,
+    5
+   ],
+   "at": [
+    19,
+    -1.6,
+    26
+   ],
+   "color": "#2b2d30"
+  },
+  {
+   "type": "box",
+   "size": [
+    24,
+    22,
+    34.5
+   ],
+   "at": [
+    24,
+    0,
+    0
+   ],
+   "color": "#fbfbf8"
+  },
+  {
+   "type": "box",
+   "size": [
+    22,
+    0.8,
+    27
+   ],
+   "at": [
+    25,
+    -0.8,
+    5
+   ],
+   "color": "#eef0f2"
+  },
+  {
+   "type": "box",
+   "size": [
+    0.8,
+    0.8,
+    5
+   ],
+   "at": [
+    43,
+    -1.6,
+    26
+   ],
+   "color": "#2b2d30"
+  },
+  {
+   "type": "box",
+   "size": [
+    24,
+    22,
+    34.5
+   ],
+   "at": [
+    48,
+    0,
+    0
+   ],
+   "color": "#fbfbf8"
+  },
+  {
+   "type": "box",
+   "size": [
+    22,
+    0.8,
+    27
+   ],
+   "at": [
+    49,
+    -0.8,
+    5
+   ],
+   "color": "#eef0f2"
+  },
+  {
+   "type": "box",
+   "size": [
+    0.8,
+    0.8,
+    5
+   ],
+   "at": [
+    67,
+    -1.6,
+    26
+   ],
+   "color": "#2b2d30"
+  },
+  {
+   "type": "box",
+   "size": [
+    24,
+    22,
+    34.5
+   ],
+   "at": [
+    72,
+    0,
+    0
+   ],
+   "color": "#fbfbf8"
+  },
+  {
+   "type": "box",
+   "size": [
+    22,
+    0.8,
+    27
+   ],
+   "at": [
+    73,
+    -0.8,
+    5
+   ],
+   "color": "#eef0f2"
+  },
+  {
+   "type": "box",
+   "size": [
+    0.8,
+    0.8,
+    5
+   ],
+   "at": [
+    91,
+    -1.6,
+    26
+   ],
+   "color": "#2b2d30"
+  },
+  {
+   "type": "box",
+   "size": [
+    24,
+    22,
+    34.5
+   ],
+   "at": [
+    96,
+    0,
+    0
+   ],
+   "color": "#fbfbf8"
+  },
+  {
+   "type": "box",
+   "size": [
+    22,
+    0.8,
+    27
+   ],
+   "at": [
+    97,
+    -0.8,
+    5
+   ],
+   "color": "#eef0f2"
+  },
+  {
+   "type": "box",
+   "size": [
+    0.8,
+    0.8,
+    5
+   ],
+   "at": [
+    115,
+    -1.6,
+    26
+   ],
+   "color": "#2b2d30"
+  },
+  {
+   "type": "box",
+   "size": [
+    120,
+    25.5,
+    1.5
+   ],
+   "at": [
+    0,
+    -1.5,
+    34.5
+   ],
+   "color": "#3f4246"
+  },
+  {
+   "type": "face",
+   "points": [
+    [
+     30,
+     2,
+     36.05
+    ],
+    [
+     48,
+     2,
+     36.05
+    ],
+    [
+     48,
+     16,
+     36.05
+    ],
+    [
+     30,
+     16,
+     36.05
+    ]
+   ],
+   "color": "#9aa3ab"
+  },
+  {
+   "type": "cylinder",
+   "radius": 0.6,
+   "height": 10,
+   "at": [
+    39,
+    19,
+    36
+   ],
+   "color": "#9aa3ab",
+   "segments": 10
+  },
+  {
+   "type": "box",
+   "size": [
+    30,
+    24,
+    36
+   ],
+   "at": [
+    120,
+    0,
+    0
+   ],
+   "color": "#d8dadc"
+  },
+  {
+   "type": "cylinder",
+   "radius": 3.5,
+   "height": 0.6,
+   "at": [
+    127,
+    6,
+    36
+   ],
+   "color": "#1c1c1c",
+   "segments": 20
+  },
+  {
+   "type": "cylinder",
+   "radius": 3.5,
+   "height": 0.6,
+   "at": [
+    143,
+    6,
+    36
+   ],
+   "color": "#1c1c1c",
+   "segments": 20
+  },
+  {
+   "type": "cylinder",
+   "radius": 3.5,
+   "height": 0.6,
+   "at": [
+    127,
+    17,
+    36
+   ],
+   "color": "#1c1c1c",
+   "segments": 20
+  },
+  {
+   "type": "cylinder",
+   "radius": 3.5,
+   "height": 0.6,
+   "at": [
+    143,
+    17,
+    36
+   ],
+   "color": "#1c1c1c",
+   "segments": 20
+  },
+  {
+   "type": "box",
+   "size": [
+    30,
+    2,
+    6
+   ],
+   "at": [
+    120,
+    22,
+    36
+   ],
+   "color": "#d8dadc"
+  },
+  {
+   "type": "box",
+   "size": [
+    36,
+    28,
+    84
+   ],
+   "at": [
+    150,
+    -4,
+    0
+   ],
+   "color": "#e3e5e7"
+  },
+  {
+   "type": "box",
+   "size": [
+    0.8,
+    1,
+    30
+   ],
+   "at": [
+    153,
+    -5,
+    44
+   ],
+   "color": "#2b2d30"
+  },
+  {
+   "type": "box",
+   "size": [
+    0.8,
+    1,
+    14
+   ],
+   "at": [
+    153,
+    -5,
+    26
+   ],
+   "color": "#2b2d30"
+  },
+  {
+   "type": "box",
+   "size": [
+    24,
+    13,
+    30
+   ],
+   "at": [
+    0,
+    11,
+    54
+   ],
+   "color": "#fbfbf8"
+  },
+  {
+   "type": "box",
+   "size": [
+    24,
+    13,
+    30
+   ],
+   "at": [
+    24,
+    11,
+    54
+   ],
+   "color": "#fbfbf8"
+  },
+  {
+   "type": "box",
+   "size": [
+    24,
+    13,
+    30
+   ],
+   "at": [
+    48,
+    11,
+    54
+   ],
+   "color": "#fbfbf8"
+  },
+  {
+   "type": "box",
+   "size": [
+    24,
+    13,
+    30
+   ],
+   "at": [
+    72,
+    11,
+    54
+   ],
+   "color": "#fbfbf8"
+  },
+  {
+   "type": "box",
+   "size": [
+    24,
+    13,
+    30
+   ],
+   "at": [
+    96,
+    11,
+    54
+   ],
+   "color": "#fbfbf8"
+  },
+  {
+   "type": "box",
+   "size": [
+    30,
+    13,
+    18
+   ],
+   "at": [
+    120,
+    11,
+    66
+   ],
+   "color": "#fbfbf8"
+  }
+ ]
+}

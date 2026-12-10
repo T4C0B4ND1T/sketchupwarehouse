@@ -1,0 +1,110 @@
+{
+ "alt": "A boxy faceted SketchUp-style building beside a smooth curved freeform shape of the kind Rhino models",
+ "view": {
+  "azimuth": 26,
+  "elevation": 14
+ },
+ "objects": [
+  {
+   "type": "box",
+   "size": [
+    120,
+    100,
+    80
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "color": "#f4f4f0"
+  },
+  {
+   "type": "box",
+   "size": [
+    70,
+    100,
+    60
+   ],
+   "at": [
+    0,
+    0,
+    80
+   ],
+   "color": "#f4f4f0"
+  },
+  {
+   "type": "prism",
+   "plane": "yz",
+   "points": [
+    [
+     0,
+     140
+    ],
+    [
+     100,
+     140
+    ],
+    [
+     50,
+     180
+    ]
+   ],
+   "height": 70,
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "color": "#5b6168"
+  },
+  {
+   "type": "sphere",
+   "radius": 70,
+   "at": [
+    260,
+    50,
+    60
+   ],
+   "color": "#cfd8e0",
+   "scale": [
+    1.5,
+    0.9,
+    0.85
+   ],
+   "edges": false
+  },
+  {
+   "type": "sphere",
+   "radius": 45,
+   "at": [
+    330,
+    50,
+    110
+   ],
+   "color": "#cfd8e0",
+   "scale": [
+    1.2,
+    0.8,
+    1
+   ],
+   "edges": false
+  },
+  {
+   "type": "sphere",
+   "radius": 38,
+   "at": [
+    205,
+    50,
+    120
+   ],
+   "color": "#cfd8e0",
+   "scale": [
+    1,
+    0.7,
+    0.9
+   ],
+   "edges": false
+  }
+ ]
+}

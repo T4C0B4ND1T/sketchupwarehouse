@@ -22,10 +22,8 @@ sources:
     url: https://help.sketchup.com/en/accounts-and-administration/supported-versions
 cover:
   src: ./images/sketchup-2027-file-exchange-dwg-ifc-usd-and-crs-changes.jpg
-  alt: Hands on a detailed architectural floor plan paper, showcasing home design layout.
-  credit: SHVETS production
-  creditUrl: https://www.pexels.com/photo/person-holding-a-floor-plan-9052461/
-  pexelsId: 9052461
+  alt: A 2D CAD floor plan on the ground in SketchUp with part of it extruded into 3D walls and a location pin marking its geo coordinates
+  kind: render
 ---
 
 SketchUp 2027.0 (build 27.0.264, released October 21, 2026 per the official release notes) has headline features like Procedures and a unified interface. Buried under them is a long list of file-exchange changes: new DWG/DXF import controls, better IFC and TrimBIM handling, wider USD support and a coordinate reference system (CRS) workflow. If your week is mostly swapping files with engineers, surveyors and Revit users, this is the part of 2027 that will save or cost you the most time.

@@ -24,10 +24,8 @@ sources:
     url: https://forums.sketchup.com/t/when-will-sketchup-2027-be-released/350044
 cover:
   src: ./images/sketchup-migrate-extensions-and-preferences-update-without-pain.jpg
-  alt: An architect working late at night in an office, using a laptop and surrounded by building models.
-  credit: Tima Miroshnichenko
-  creditUrl: https://www.pexels.com/photo/a-man-working-in-the-office-6615044/
-  pexelsId: 6615044
+  alt: Extension blocks being carried along a dashed path from an older laptop to a newer one, modeled in SketchUp
+  kind: render
 ---
 
 SketchUp 2026.2 changed one small but useful thing for anyone who installs new versions: the Migrate Extensions tool no longer needs a restart, and your extensions appear in your workspace in the same positions as before. If you update every year, this is the part of the process that used to eat an afternoon. This article walks through the full migration so your new install feels like your old one.

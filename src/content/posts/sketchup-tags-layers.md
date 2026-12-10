@@ -25,10 +25,8 @@ sources:
     url: https://forums.sketchup.com/t/improved-tag-management-in-sketchup-shop-and-sketchup-for-schools/156590
 cover:
   src: ./images/sketchup-tags-layers.jpg
-  alt: A young female architect working on floor plans at home, blending creativity and professionalism.
-  credit: Antoni Shkraba
-  creditUrl: https://www.pexels.com/photo/architect-working-on-floor-plans-5292242/
-  pexelsId: 5292242
+  alt: A SketchUp building exploded into stacked floors, each floor colored by its own tag
+  kind: render
 ---
 
 If you are using tags to hold your model together, or tagging loose edges and faces one by one, you are working harder than you need to. Tags control what you see, not how geometry is built. Group first, tag the groups, and use folders to keep the list short.

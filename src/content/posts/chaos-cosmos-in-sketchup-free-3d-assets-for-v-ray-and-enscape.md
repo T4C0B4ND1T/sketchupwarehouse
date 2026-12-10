@@ -25,10 +25,8 @@ sources:
     url: https://www.chaos.com/vray/sketchup/features
 cover:
   src: ./images/chaos-cosmos-in-sketchup-free-3d-assets-for-v-ray-and-enscape.jpg
-  alt: A close-up of an elegant gray sofa with an artistic decorative cushion in a modern living room.
-  credit: Vidal Balielo Jr.
-  creditUrl: https://www.pexels.com/photo/brown-and-white-throw-pillow-on-the-couch-11295890/
-  pexelsId: 11295890
+  alt: "A gallery of ready-made 3D assets on plinths in SketchUp: a tree, an armchair, a potted plant, a floor lamp and a car"
+  kind: render
 ---
 
 Chaos Cosmos is a library of render-ready 3D models, materials and HDRI skies that you browse from inside Chaos products, including V-Ray for SketchUp and Enscape. Chaos describes it as free content, but what you can actually reach depends on your product and plan, so check that before you build a workflow around it.

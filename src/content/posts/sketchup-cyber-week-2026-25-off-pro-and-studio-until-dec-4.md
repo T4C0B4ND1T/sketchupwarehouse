@@ -24,10 +24,8 @@ sources:
     url: https://help.sketchup.com/en/release-notes/sketchup-desktop-20270
 cover:
   src: ./images/sketchup-cyber-week-2026-25-off-pro-and-studio-until-dec-4.jpg
-  alt: Top view of an architect's desk featuring blueprints, laptop, notebook, and coffee cup on a marble surface.
-  credit: Mikhail Nilov
-  creditUrl: https://www.pexels.com/photo/an-architect-s-work-table-with-tools-and-blueprints-6894105/
-  pexelsId: 6894105
+  alt: A wrapped gift box with a ribbon and bow next to a price tag, modeled in SketchUp
+  kind: render
 ---
 
 Trimble is selling most SketchUp subscriptions at 25% off through December 4, 2026. On Trimble's own pricing page that means Pro drops from $399 to $299.25 per user per year, and Studio from $859 to $644.25, using the code CYBERSK26. It's a one-term discount on new purchases and some upgrades, not on renewals, so check which bucket you're in before you spend anything.

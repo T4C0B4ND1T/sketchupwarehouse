@@ -1,0 +1,399 @@
+{
+ "alt": "A gallery of ready-made 3D assets on plinths in SketchUp: a tree, an armchair, a potted plant, a floor lamp and a car",
+ "view": {
+  "azimuth": 22,
+  "elevation": 14
+ },
+ "axes": false,
+ "objects": [
+  {
+   "type": "box",
+   "size": [
+    90,
+    90,
+    8
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "color": "#e9e6df"
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 67.5,
+   "at": [
+    45,
+    45,
+    8
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 45,
+   "at": [
+    45,
+    45,
+    107
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "box",
+   "size": [
+    60,
+    60,
+    8
+   ],
+   "at": [
+    110,
+    15,
+    0
+   ],
+   "color": "#e9e6df"
+  },
+  {
+   "type": "box",
+   "size": [
+    1.6,
+    1.6,
+    17
+   ],
+   "at": [
+    131,
+    36,
+    8
+   ],
+   "color": "#7b5434"
+  },
+  {
+   "type": "box",
+   "size": [
+    1.6,
+    1.6,
+    17
+   ],
+   "at": [
+    147,
+    36,
+    8
+   ],
+   "color": "#7b5434"
+  },
+  {
+   "type": "box",
+   "size": [
+    1.6,
+    1.6,
+    17
+   ],
+   "at": [
+    131,
+    52,
+    8
+   ],
+   "color": "#7b5434"
+  },
+  {
+   "type": "box",
+   "size": [
+    1.6,
+    1.6,
+    17
+   ],
+   "at": [
+    147,
+    52,
+    8
+   ],
+   "color": "#7b5434"
+  },
+  {
+   "type": "box",
+   "size": [
+    17.6,
+    17.6,
+    2
+   ],
+   "at": [
+    131,
+    36,
+    25
+   ],
+   "color": "#c2703d"
+  },
+  {
+   "type": "box",
+   "size": [
+    17.6,
+    1.6,
+    16
+   ],
+   "at": [
+    131,
+    52,
+    27
+   ],
+   "color": "#7b5434"
+  },
+  {
+   "type": "box",
+   "size": [
+    50,
+    50,
+    8
+   ],
+   "at": [
+    190,
+    20,
+    0
+   ],
+   "color": "#e9e6df"
+  },
+  {
+   "type": "cylinder",
+   "radius": 8.4,
+   "height": 16.8,
+   "at": [
+    215,
+    45,
+    8
+   ],
+   "color": "#b8b6ae",
+   "radiusTop": 10.2,
+   "segments": 20
+  },
+  {
+   "type": "sphere",
+   "radius": 15.6,
+   "at": [
+    215,
+    45,
+    41.6
+   ],
+   "color": "#6f9a4f",
+   "edges": false,
+   "scale": [
+    1,
+    1,
+    1.3
+   ]
+  },
+  {
+   "type": "box",
+   "size": [
+    40,
+    40,
+    8
+   ],
+   "at": [
+    260,
+    25,
+    0
+   ],
+   "color": "#e9e6df"
+  },
+  {
+   "type": "cylinder",
+   "radius": 6,
+   "height": 1,
+   "at": [
+    280,
+    45,
+    8
+   ],
+   "color": "#2b2d30"
+  },
+  {
+   "type": "cylinder",
+   "radius": 0.6,
+   "height": 56,
+   "at": [
+    280,
+    45,
+    9
+   ],
+   "color": "#2b2d30",
+   "segments": 10
+  },
+  {
+   "type": "cylinder",
+   "radius": 8,
+   "height": 10,
+   "at": [
+    280,
+    45,
+    64
+   ],
+   "color": "#f3e6c4",
+   "radiusTop": 5,
+   "segments": 24
+  },
+  {
+   "type": "box",
+   "size": [
+    200,
+    100,
+    8
+   ],
+   "at": [
+    320,
+    -5,
+    0
+   ],
+   "color": "#e9e6df"
+  },
+  {
+   "type": "box",
+   "size": [
+    170,
+    70,
+    22
+   ],
+   "at": [
+    335,
+    10,
+    20
+   ],
+   "color": "#3c6fb0"
+  },
+  {
+   "type": "prism",
+   "plane": "xz",
+   "points": [
+    [
+     40,
+     34
+    ],
+    [
+     130,
+     34
+    ],
+    [
+     112,
+     54
+    ],
+    [
+     58,
+     54
+    ]
+   ],
+   "height": 64,
+   "at": [
+    335,
+    13,
+    8
+   ],
+   "color": "#3c6fb0"
+  },
+  {
+   "type": "face",
+   "points": [
+    [
+     395,
+     12.9,
+     44
+    ],
+    [
+     417,
+     12.9,
+     44
+    ],
+    [
+     417,
+     12.9,
+     59
+    ],
+    [
+     397,
+     12.9,
+     59
+    ]
+   ],
+   "color": "#7fa9c9"
+  },
+  {
+   "type": "face",
+   "points": [
+    [
+     421,
+     12.9,
+     44
+    ],
+    [
+     445,
+     12.9,
+     44
+    ],
+    [
+     443,
+     12.9,
+     59
+    ],
+    [
+     421,
+     12.9,
+     59
+    ]
+   ],
+   "color": "#7fa9c9"
+  },
+  {
+   "type": "cylinder",
+   "radius": 13,
+   "height": 11,
+   "at": [
+    367,
+    9,
+    21
+   ],
+   "color": "#1c1c1c",
+   "axis": "y",
+   "segments": 24
+  },
+  {
+   "type": "cylinder",
+   "radius": 13,
+   "height": 11,
+   "at": [
+    473,
+    9,
+    21
+   ],
+   "color": "#1c1c1c",
+   "axis": "y",
+   "segments": 24
+  },
+  {
+   "type": "cylinder",
+   "radius": 13,
+   "height": 11,
+   "at": [
+    367,
+    70,
+    21
+   ],
+   "color": "#1c1c1c",
+   "axis": "y",
+   "segments": 24
+  },
+  {
+   "type": "cylinder",
+   "radius": 13,
+   "height": 11,
+   "at": [
+    473,
+    70,
+    21
+   ],
+   "color": "#1c1c1c",
+   "axis": "y",
+   "segments": 24
+  }
+ ]
+}

@@ -24,10 +24,8 @@ sources:
     url: https://forums.sketchup.com/t/important-update-end-of-support-for-intel-mac-and-windows-10-in-future-sketchup-for-desktop-releases/350196
 cover:
   src: ./images/sketchup-system-requirements.jpg
-  alt: A clean and stylish workspace featuring dual monitors, a lamp, and office supplies.
-  credit: Lee Campbell
-  creditUrl: https://www.pexels.com/photo/imac-aluminum-on-table-115655/
-  pexelsId: 115655
+  alt: "A desktop workstation modeled in SketchUp: tower PC with a graphics card, a monitor showing a model, and a keyboard"
+  kind: render
 ---
 
 SketchUp 2027 needs Windows 11 or a Mac with Apple silicon, at least 8 GB of RAM on Windows, a discrete graphics card on Windows, and 6 GB of free disk space. Those are minimums, though, and they describe a machine that opens SketchUp, not one that stays pleasant with a large model. This guide covers the official numbers first, then what I'd actually buy or upgrade.

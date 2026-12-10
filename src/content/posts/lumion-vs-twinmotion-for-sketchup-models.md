@@ -27,10 +27,8 @@ sources:
     url: https://forums.sketchup.com/t/twinmotion-becomes-free-once-more/269808
 cover:
   src: ./images/lumion-vs-twinmotion-for-sketchup-models.jpg
-  alt: Architect in orange helmet presenting building blueprints in a modern office setting. Professional and confident.
-  credit: Gustavo Fring
-  creditUrl: https://www.pexels.com/photo/a-man-wearing-safety-helmet-while-holding-a-pencil-6285138/
-  pexelsId: 6285138
+  alt: A landscaped SketchUp scene with a small house, a pond, a park bench and trees, the kind of site Lumion and Twinmotion render
+  kind: render
 ---
 
 Both Lumion and Twinmotion turn a SketchUp model into a polished still, video or walkthrough without a render-farm mindset. The short version: Lumion is the stronger choice if you want a big built-in library and a Windows-only, SketchUp-friendly LiveSync workflow, while Twinmotion is the one to look at first if your budget is tight, because Epic offers it free below a revenue threshold.

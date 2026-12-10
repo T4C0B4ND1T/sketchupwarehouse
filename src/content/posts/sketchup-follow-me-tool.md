@@ -25,10 +25,8 @@ sources:
     url: https://community.sketchucation.com/post/1032232
 cover:
   src: ./images/sketchup-follow-me-tool.jpg
-  alt: Bright white ceiling with a single hanging light bulb highlighting minimal interior design.
-  credit: La Miko
-  creditUrl: https://www.pexels.com/photo/photo-of-white-painted-ceiling-3615726/
-  pexelsId: 3615726
+  alt: "SketchUp models made with Follow Me: crown molding swept along a room corner, a turned baluster and a bent pipe with its dashed path"
+  kind: render
 ---
 
 The Follow Me tool extrudes a flat face along a path of connected edges. Use it for anything with a constant cross-section that runs along a line or around a perimeter: crown molding, baseboards, gutters, pipes and handrails. It also builds lathed shapes such as spindles, bowls and vases.

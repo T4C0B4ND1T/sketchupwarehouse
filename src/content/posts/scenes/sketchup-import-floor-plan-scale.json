@@ -1,0 +1,234 @@
+{
+ "alt": "A floor plan image laid flat in SketchUp with a tape-measure line across one wall and the first walls traced up in 3D",
+ "view": {
+  "azimuth": 20,
+  "elevation": 34
+ },
+ "objects": [
+  {
+   "type": "face",
+   "points": [
+    [
+     0,
+     0,
+     0.1
+    ],
+    [
+     400,
+     0,
+     0.1
+    ],
+    [
+     400,
+     300,
+     0.1
+    ],
+    [
+     0,
+     300,
+     0.1
+    ]
+   ],
+   "color": "#fbfaf5"
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     30,
+     30,
+     0.2
+    ],
+    [
+     370,
+     30,
+     0.2
+    ]
+   ],
+   "color": "#333333",
+   "width": 3
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     370,
+     30,
+     0.2
+    ],
+    [
+     370,
+     270,
+     0.2
+    ]
+   ],
+   "color": "#333333",
+   "width": 3
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     370,
+     270,
+     0.2
+    ],
+    [
+     30,
+     270,
+     0.2
+    ]
+   ],
+   "color": "#333333",
+   "width": 3
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     30,
+     270,
+     0.2
+    ],
+    [
+     30,
+     30,
+     0.2
+    ]
+   ],
+   "color": "#333333",
+   "width": 3
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     200,
+     30,
+     0.2
+    ],
+    [
+     200,
+     170,
+     0.2
+    ]
+   ],
+   "color": "#333333",
+   "width": 3
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     200,
+     170,
+     0.2
+    ],
+    [
+     370,
+     170,
+     0.2
+    ]
+   ],
+   "color": "#333333",
+   "width": 3
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     110,
+     170,
+     0.2
+    ],
+    [
+     30,
+     170,
+     0.2
+    ]
+   ],
+   "color": "#333333",
+   "width": 3
+  },
+  {
+   "type": "box",
+   "size": [
+    170,
+    6,
+    96
+   ],
+   "at": [
+    30,
+    24,
+    0
+   ],
+   "color": "#f4f4f0"
+  },
+  {
+   "type": "box",
+   "size": [
+    6,
+    146,
+    96
+   ],
+   "at": [
+    24,
+    24,
+    0
+   ],
+   "color": "#f4f4f0"
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     200,
+     14,
+     0.4
+    ],
+    [
+     370,
+     14,
+     0.4
+    ]
+   ],
+   "color": "#c0392b",
+   "width": 2.2,
+   "dashed": true
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     200,
+     6,
+     0.4
+    ],
+    [
+     200,
+     22,
+     0.4
+    ]
+   ],
+   "color": "#c0392b",
+   "width": 2
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     370,
+     6,
+     0.4
+    ],
+    [
+     370,
+     22,
+     0.4
+    ]
+   ],
+   "color": "#c0392b",
+   "width": 2
+  }
+ ]
+}

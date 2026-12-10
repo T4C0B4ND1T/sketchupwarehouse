@@ -20,10 +20,8 @@ sources:
     url: https://help.sketchup.com/en
 cover:
   src: ./images/3d-warehouse-sketchup-download.jpg
-  alt: Comfortable couch with pillows and wooden table with soft chairs in modern studio apartment with kitchen zone in daylight
-  credit: Max Vakhtbovych
-  creditUrl: https://www.pexels.com/photo/modern-studio-apartment-interior-with-sofa-and-kitchen-zone-6492402/
-  pexelsId: 6492402
+  alt: A downloaded SketchUp sofa and side table sitting under a large orange download arrow
+  kind: render
 ---
 
 3D Warehouse is Trimble's free online library of SketchUp models — furniture, fixtures, people, vehicles, trees and a huge range of manufacturer products. It can save hours on every project, but it's also the fastest way to turn a snappy model into a sluggish one. Here's how to use it well.

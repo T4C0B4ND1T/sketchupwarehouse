@@ -1,0 +1,1922 @@
+{
+ "alt": "A SketchUp house surrounded by dozens of detailed high-polygon trees, the kind of geometry that slows a model down",
+ "view": {
+  "azimuth": 30,
+  "elevation": 18
+ },
+ "objects": [
+  {
+   "type": "box",
+   "size": [
+    200,
+    160,
+    110
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "color": "#efe9dc"
+  },
+  {
+   "type": "prism",
+   "plane": "yz",
+   "points": [
+    [
+     -8,
+     108
+    ],
+    [
+     168,
+     108
+    ],
+    [
+     80,
+     180
+    ]
+   ],
+   "height": 216,
+   "at": [
+    -8,
+    0,
+    0
+   ],
+   "color": "#7a4b3a"
+  },
+  {
+   "type": "box",
+   "size": [
+    36,
+    1,
+    80
+   ],
+   "at": [
+    44,
+    -1,
+    0
+   ],
+   "color": "#7b5434"
+  },
+  {
+   "type": "box",
+   "size": [
+    40,
+    1,
+    44
+   ],
+   "at": [
+    120,
+    -1,
+    36
+   ],
+   "color": "#7fa9c9"
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 75.15,
+   "at": [
+    -257,
+    301,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 50.1,
+   "at": [
+    -257,
+    301,
+    110.22
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 82.8,
+   "at": [
+    -264,
+    382,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 55.199999999999996,
+   "at": [
+    -264,
+    382,
+    121.44000000000001
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 90.45,
+   "at": [
+    -271,
+    433,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "cylinder",
+   "radius": 45,
+   "height": 150.75,
+   "at": [
+    -271,
+    433,
+    50.25
+   ],
+   "color": "#4d7a3a",
+   "radiusTop": 0.5,
+   "segments": 12
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 98.10000000000001,
+   "at": [
+    -278,
+    514,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 65.39999999999999,
+   "at": [
+    -278,
+    514,
+    143.88
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 69.75,
+   "at": [
+    -255,
+    595,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 46.5,
+   "at": [
+    -255,
+    595,
+    102.30000000000001
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 77.4,
+   "at": [
+    -262,
+    646,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "cylinder",
+   "radius": 45,
+   "height": 129,
+   "at": [
+    -262,
+    646,
+    43
+   ],
+   "color": "#4d7a3a",
+   "radiusTop": 0.5,
+   "segments": 12
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 85.05,
+   "at": [
+    -199,
+    307,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 56.699999999999996,
+   "at": [
+    -199,
+    307,
+    124.74000000000001
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 92.7,
+   "at": [
+    -206,
+    388,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 61.8,
+   "at": [
+    -206,
+    388,
+    135.96
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 100.35000000000001,
+   "at": [
+    -183,
+    439,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "cylinder",
+   "radius": 45,
+   "height": 167.25,
+   "at": [
+    -183,
+    439,
+    55.75
+   ],
+   "color": "#4d7a3a",
+   "radiusTop": 0.5,
+   "segments": 12
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 72,
+   "at": [
+    -190,
+    520,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 48,
+   "at": [
+    -190,
+    520,
+    105.60000000000001
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 79.65,
+   "at": [
+    -197,
+    571,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 53.1,
+   "at": [
+    -197,
+    571,
+    116.82000000000001
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 87.3,
+   "at": [
+    -204,
+    652,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "cylinder",
+   "radius": 45,
+   "height": 145.5,
+   "at": [
+    -204,
+    652,
+    48.5
+   ],
+   "color": "#4d7a3a",
+   "radiusTop": 0.5,
+   "segments": 12
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 94.95,
+   "at": [
+    -111,
+    313,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 63.3,
+   "at": [
+    -111,
+    313,
+    139.26000000000002
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 102.60000000000001,
+   "at": [
+    -118,
+    364,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 68.39999999999999,
+   "at": [
+    -118,
+    364,
+    150.48000000000002
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 74.25,
+   "at": [
+    -125,
+    445,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "cylinder",
+   "radius": 45,
+   "height": 123.75,
+   "at": [
+    -125,
+    445,
+    41.25
+   ],
+   "color": "#4d7a3a",
+   "radiusTop": 0.5,
+   "segments": 12
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 81.9,
+   "at": [
+    -132,
+    526,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 54.6,
+   "at": [
+    -132,
+    526,
+    120.12
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 89.55,
+   "at": [
+    -139,
+    577,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 59.699999999999996,
+   "at": [
+    -139,
+    577,
+    131.34
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 97.2,
+   "at": [
+    -116,
+    658,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "cylinder",
+   "radius": 45,
+   "height": 162,
+   "at": [
+    -116,
+    658,
+    54
+   ],
+   "color": "#4d7a3a",
+   "radiusTop": 0.5,
+   "segments": 12
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 68.85000000000001,
+   "at": [
+    -53,
+    319,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 45.9,
+   "at": [
+    -53,
+    319,
+    100.98
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 76.5,
+   "at": [
+    -60,
+    370,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 51,
+   "at": [
+    -60,
+    370,
+    112.2
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 84.15,
+   "at": [
+    -67,
+    451,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "cylinder",
+   "radius": 45,
+   "height": 140.25,
+   "at": [
+    -67,
+    451,
+    46.75
+   ],
+   "color": "#4d7a3a",
+   "radiusTop": 0.5,
+   "segments": 12
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 91.8,
+   "at": [
+    -44,
+    502,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 61.199999999999996,
+   "at": [
+    -44,
+    502,
+    134.64000000000001
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 99.45,
+   "at": [
+    -51,
+    583,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 66.3,
+   "at": [
+    -51,
+    583,
+    145.86
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 71.10000000000001,
+   "at": [
+    -58,
+    664,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "cylinder",
+   "radius": 45,
+   "height": 118.5,
+   "at": [
+    -58,
+    664,
+    39.5
+   ],
+   "color": "#4d7a3a",
+   "radiusTop": 0.5,
+   "segments": 12
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 78.75,
+   "at": [
+    5,
+    295,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 52.5,
+   "at": [
+    5,
+    295,
+    115.5
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 86.4,
+   "at": [
+    28,
+    376,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 57.599999999999994,
+   "at": [
+    28,
+    376,
+    126.72
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 94.05,
+   "at": [
+    21,
+    457,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "cylinder",
+   "radius": 45,
+   "height": 156.75,
+   "at": [
+    21,
+    457,
+    52.25
+   ],
+   "color": "#4d7a3a",
+   "radiusTop": 0.5,
+   "segments": 12
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 101.7,
+   "at": [
+    14,
+    508,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 67.8,
+   "at": [
+    14,
+    508,
+    149.16
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 73.35000000000001,
+   "at": [
+    7,
+    589,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 48.9,
+   "at": [
+    7,
+    589,
+    107.58
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 81,
+   "at": [
+    0,
+    640,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "cylinder",
+   "radius": 45,
+   "height": 135,
+   "at": [
+    0,
+    640,
+    45
+   ],
+   "color": "#4d7a3a",
+   "radiusTop": 0.5,
+   "segments": 12
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 88.65,
+   "at": [
+    93,
+    301,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 59.099999999999994,
+   "at": [
+    93,
+    301,
+    130.02
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 96.3,
+   "at": [
+    86,
+    382,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 64.2,
+   "at": [
+    86,
+    382,
+    141.24
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 67.95,
+   "at": [
+    79,
+    433,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "cylinder",
+   "radius": 45,
+   "height": 113.25,
+   "at": [
+    79,
+    433,
+    37.75
+   ],
+   "color": "#4d7a3a",
+   "radiusTop": 0.5,
+   "segments": 12
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 75.60000000000001,
+   "at": [
+    72,
+    514,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 50.4,
+   "at": [
+    72,
+    514,
+    110.88000000000001
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 83.25,
+   "at": [
+    95,
+    595,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 55.5,
+   "at": [
+    95,
+    595,
+    122.10000000000001
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 90.9,
+   "at": [
+    88,
+    646,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "cylinder",
+   "radius": 45,
+   "height": 151.5,
+   "at": [
+    88,
+    646,
+    50.5
+   ],
+   "color": "#4d7a3a",
+   "radiusTop": 0.5,
+   "segments": 12
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 98.55,
+   "at": [
+    151,
+    307,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 65.7,
+   "at": [
+    151,
+    307,
+    144.54000000000002
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 70.2,
+   "at": [
+    144,
+    388,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 46.8,
+   "at": [
+    144,
+    388,
+    102.96000000000001
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 77.85000000000001,
+   "at": [
+    167,
+    439,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "cylinder",
+   "radius": 45,
+   "height": 129.75,
+   "at": [
+    167,
+    439,
+    43.25
+   ],
+   "color": "#4d7a3a",
+   "radiusTop": 0.5,
+   "segments": 12
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 85.5,
+   "at": [
+    160,
+    520,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 57,
+   "at": [
+    160,
+    520,
+    125.4
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 93.15,
+   "at": [
+    153,
+    571,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 62.099999999999994,
+   "at": [
+    153,
+    571,
+    136.62
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 100.8,
+   "at": [
+    146,
+    652,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "cylinder",
+   "radius": 45,
+   "height": 168,
+   "at": [
+    146,
+    652,
+    56
+   ],
+   "color": "#4d7a3a",
+   "radiusTop": 0.5,
+   "segments": 12
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 72.45,
+   "at": [
+    239,
+    313,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 48.3,
+   "at": [
+    239,
+    313,
+    106.26
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 80.10000000000001,
+   "at": [
+    232,
+    364,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 53.4,
+   "at": [
+    232,
+    364,
+    117.48
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 87.75,
+   "at": [
+    225,
+    445,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "cylinder",
+   "radius": 45,
+   "height": 146.25,
+   "at": [
+    225,
+    445,
+    48.75
+   ],
+   "color": "#4d7a3a",
+   "radiusTop": 0.5,
+   "segments": 12
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 95.4,
+   "at": [
+    218,
+    526,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 63.599999999999994,
+   "at": [
+    218,
+    526,
+    139.92000000000002
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 103.05,
+   "at": [
+    211,
+    577,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 68.7,
+   "at": [
+    211,
+    577,
+    151.14000000000001
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 74.7,
+   "at": [
+    234,
+    658,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "cylinder",
+   "radius": 45,
+   "height": 124.5,
+   "at": [
+    234,
+    658,
+    41.5
+   ],
+   "color": "#4d7a3a",
+   "radiusTop": 0.5,
+   "segments": 12
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 82.35000000000001,
+   "at": [
+    297,
+    319,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 54.9,
+   "at": [
+    297,
+    319,
+    120.78
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 90,
+   "at": [
+    290,
+    370,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 60,
+   "at": [
+    290,
+    370,
+    132
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 97.65,
+   "at": [
+    283,
+    451,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "cylinder",
+   "radius": 45,
+   "height": 162.75,
+   "at": [
+    283,
+    451,
+    54.25
+   ],
+   "color": "#4d7a3a",
+   "radiusTop": 0.5,
+   "segments": 12
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 69.3,
+   "at": [
+    306,
+    502,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 46.199999999999996,
+   "at": [
+    306,
+    502,
+    101.64
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 76.95,
+   "at": [
+    299,
+    583,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 51.3,
+   "at": [
+    299,
+    583,
+    112.86
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 84.60000000000001,
+   "at": [
+    292,
+    664,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "cylinder",
+   "radius": 45,
+   "height": 141,
+   "at": [
+    292,
+    664,
+    47
+   ],
+   "color": "#4d7a3a",
+   "radiusTop": 0.5,
+   "segments": 12
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 92.25,
+   "at": [
+    355,
+    295,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 61.5,
+   "at": [
+    355,
+    295,
+    135.3
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 99.9,
+   "at": [
+    378,
+    376,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 66.6,
+   "at": [
+    378,
+    376,
+    146.52
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 71.55,
+   "at": [
+    371,
+    457,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "cylinder",
+   "radius": 45,
+   "height": 119.25,
+   "at": [
+    371,
+    457,
+    39.75
+   ],
+   "color": "#4d7a3a",
+   "radiusTop": 0.5,
+   "segments": 12
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 79.2,
+   "at": [
+    364,
+    508,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 52.8,
+   "at": [
+    364,
+    508,
+    116.16000000000001
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 86.85000000000001,
+   "at": [
+    357,
+    589,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 57.9,
+   "at": [
+    357,
+    589,
+    127.38000000000001
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 94.5,
+   "at": [
+    350,
+    640,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "cylinder",
+   "radius": 45,
+   "height": 157.5,
+   "at": [
+    350,
+    640,
+    52.5
+   ],
+   "color": "#4d7a3a",
+   "radiusTop": 0.5,
+   "segments": 12
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 102.15,
+   "at": [
+    443,
+    301,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 68.1,
+   "at": [
+    443,
+    301,
+    149.82
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 73.8,
+   "at": [
+    436,
+    382,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 49.199999999999996,
+   "at": [
+    436,
+    382,
+    108.24000000000001
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 81.45,
+   "at": [
+    429,
+    433,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "cylinder",
+   "radius": 45,
+   "height": 135.75,
+   "at": [
+    429,
+    433,
+    45.25
+   ],
+   "color": "#4d7a3a",
+   "radiusTop": 0.5,
+   "segments": 12
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 89.10000000000001,
+   "at": [
+    422,
+    514,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 59.4,
+   "at": [
+    422,
+    514,
+    130.68
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 96.75,
+   "at": [
+    445,
+    595,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 64.5,
+   "at": [
+    445,
+    595,
+    141.9
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 68.4,
+   "at": [
+    438,
+    646,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "cylinder",
+   "radius": 45,
+   "height": 114,
+   "at": [
+    438,
+    646,
+    38
+   ],
+   "color": "#4d7a3a",
+   "radiusTop": 0.5,
+   "segments": 12
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 76.05,
+   "at": [
+    501,
+    307,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 50.699999999999996,
+   "at": [
+    501,
+    307,
+    111.54
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 83.7,
+   "at": [
+    494,
+    388,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 55.8,
+   "at": [
+    494,
+    388,
+    122.76
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 91.35000000000001,
+   "at": [
+    517,
+    439,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "cylinder",
+   "radius": 45,
+   "height": 152.25,
+   "at": [
+    517,
+    439,
+    50.75
+   ],
+   "color": "#4d7a3a",
+   "radiusTop": 0.5,
+   "segments": 12
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 99,
+   "at": [
+    510,
+    520,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 66,
+   "at": [
+    510,
+    520,
+    145.20000000000002
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 70.65,
+   "at": [
+    503,
+    571,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 47.1,
+   "at": [
+    503,
+    571,
+    103.62
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 78.3,
+   "at": [
+    496,
+    652,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "cylinder",
+   "radius": 45,
+   "height": 130.5,
+   "at": [
+    496,
+    652,
+    43.5
+   ],
+   "color": "#4d7a3a",
+   "radiusTop": 0.5,
+   "segments": 12
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 85.95,
+   "at": [
+    589,
+    313,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 57.3,
+   "at": [
+    589,
+    313,
+    126.06
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 93.60000000000001,
+   "at": [
+    582,
+    364,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 62.4,
+   "at": [
+    582,
+    364,
+    137.28
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 101.25,
+   "at": [
+    575,
+    445,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "cylinder",
+   "radius": 45,
+   "height": 168.75,
+   "at": [
+    575,
+    445,
+    56.25
+   ],
+   "color": "#4d7a3a",
+   "radiusTop": 0.5,
+   "segments": 12
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 72.9,
+   "at": [
+    568,
+    526,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 48.6,
+   "at": [
+    568,
+    526,
+    106.92
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 80.55,
+   "at": [
+    561,
+    577,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 53.699999999999996,
+   "at": [
+    561,
+    577,
+    118.14
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 88.2,
+   "at": [
+    584,
+    658,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "cylinder",
+   "radius": 45,
+   "height": 147,
+   "at": [
+    584,
+    658,
+    49
+   ],
+   "color": "#4d7a3a",
+   "radiusTop": 0.5,
+   "segments": 12
+  }
+ ]
+}

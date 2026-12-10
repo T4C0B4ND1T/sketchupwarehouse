@@ -25,10 +25,8 @@ sources:
     url: https://timnath.org/wp-content/uploads/2022/03/2018-RESIDENTIAL-STAIR-GUIDE.pdf
 cover:
   src: ./images/how-to-model-stairs-in-sketchup.jpg
-  alt: A beautifully designed spiral staircase with marble steps and wooden panels, showcasing architectural elegance.
-  credit: Mehmet Turgut  Kirkgoz
-  creditUrl: https://www.pexels.com/photo/elegant-spiral-staircase-with-wooden-panels-40211701/
-  pexelsId: 40211701
+  alt: A SketchUp model of a straight wooden staircase with 12 treads, closed risers and two sloped stringers
+  kind: render
 ---
 
 Most people model stairs by drawing every step by hand and nudging the last few until the top lines up with the floor. The fix is to do the arithmetic first, build one step, and let SketchUp's Move tool array copy it. This article covers a straight run, with rise and run that stay inside typical residential code limits.

@@ -23,10 +23,8 @@ sources:
     url: https://forums.sketchup.com/t/why-does-sketchup-do-this/214828
 cover:
   src: ./images/sketchup-z-fighting.jpg
-  alt: Architect reviewing floor plans indoors, wearing safety gear, focused on construction planning.
-  credit: Thirdman
-  creditUrl: https://www.pexels.com/photo/engineer-looking-on-a-floor-plan-8482555/
-  pexelsId: 8482555
+  alt: A SketchUp wall where two overlapping faces flicker in a broken brick-and-white pattern, the classic z-fighting glitch
+  kind: render
 ---
 
 If two surfaces in your model shimmer, stripe or swap places as you orbit, you are probably asking SketchUp to draw two faces in exactly the same spot. That is z-fighting, and the fix is to give each surface its own space, or to make them one surface. A second, look-alike problem is camera clipping, where faces vanish or get sliced as you zoom. Your model isn't damaged in either case.

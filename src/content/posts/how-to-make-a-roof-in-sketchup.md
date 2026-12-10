@@ -30,10 +30,8 @@ sources:
     url: https://sketchucation.com/pluginstore?pln=Roof
 cover:
   src: ./images/how-to-make-a-roof-in-sketchup.jpg
-  alt: Wooden roof structure in progress with open sky view, ideal for construction themes.
-  credit: Saeed Khokhar
-  creditUrl: https://www.pexels.com/photo/wooden-frame-of-roof-on-concrete-building-8491085/
-  pexelsId: 8491085
+  alt: Three SketchUp house models side by side with a gable roof, a hip roof and a single-slope shed roof
+  kind: render
 ---
 
 If your roofs keep coming out as stacked boxes, or as a pile of triangles you can't edit, you are probably building the roof as a separate object instead of raising it out of the building's top face. The fix is to keep the roof attached to the walls' outline and move a single edge, because SketchUp does the rest of the geometry for you.

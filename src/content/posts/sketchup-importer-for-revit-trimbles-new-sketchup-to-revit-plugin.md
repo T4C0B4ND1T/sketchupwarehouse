@@ -24,10 +24,8 @@ sources:
     url: https://help.sketchup.com/revit-interoperability/revit-to-sketchup
 cover:
   src: ./images/sketchup-importer-for-revit-trimbles-new-sketchup-to-revit-plugin.jpg
-  alt: Architect reviewing building models and designs at a work desk under soft lighting in a modern office setting.
-  credit: Tima Miroshnichenko
-  creditUrl: https://www.pexels.com/photo/a-man-working-behind-his-desk-6614750/
-  pexelsId: 6614750
+  alt: An office building modeled in SketchUp with a curtain wall grid of mullions and glass, the type of model the SketchUp Importer brings into Revit
+  kind: render
 ---
 
 Trimble is building a plugin that runs inside Revit and converts SketchUp components into native, editable Revit elements. It is called the SketchUp Importer for Revit, and it targets the most expensive step in the SketchUp-to-Revit handoff: rebuilding walls, floors and openings by hand. It is in testing, so treat it as something to evaluate, not something to base a deadline on.
