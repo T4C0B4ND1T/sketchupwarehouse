@@ -1,0 +1,269 @@
+{
+ "alt": "Two camera tripods pointed at the same SketchUp house from opposite sides, comparing two renderers",
+ "view": {
+  "azimuth": 8,
+  "elevation": 16
+ },
+ "axes": false,
+ "objects": [
+  {
+   "type": "box",
+   "size": [
+    180,
+    140,
+    104
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "color": "#efe9dc"
+  },
+  {
+   "type": "prism",
+   "plane": "yz",
+   "points": [
+    [
+     -8,
+     102
+    ],
+    [
+     148,
+     102
+    ],
+    [
+     70,
+     168
+    ]
+   ],
+   "height": 196,
+   "at": [
+    -8,
+    0,
+    0
+   ],
+   "color": "#7a4b3a"
+  },
+  {
+   "type": "box",
+   "size": [
+    36,
+    1,
+    80
+   ],
+   "at": [
+    39.6,
+    -1,
+    0
+   ],
+   "color": "#7b5434"
+  },
+  {
+   "type": "box",
+   "size": [
+    40,
+    1,
+    44
+   ],
+   "at": [
+    108,
+    -1,
+    36
+   ],
+   "color": "#7fa9c9"
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     -70,
+     -128,
+     0
+    ],
+    [
+     -60,
+     -120,
+     52
+    ]
+   ],
+   "color": "#2b2d30",
+   "width": 2.2
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     -50,
+     -128,
+     0
+    ],
+    [
+     -60,
+     -120,
+     52
+    ]
+   ],
+   "color": "#2b2d30",
+   "width": 2.2
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     -60,
+     -108,
+     0
+    ],
+    [
+     -60,
+     -120,
+     52
+    ]
+   ],
+   "color": "#2b2d30",
+   "width": 2.2
+  },
+  {
+   "type": "box",
+   "size": [
+    10,
+    5,
+    7
+   ],
+   "at": [
+    -65,
+    -122.5,
+    52
+   ],
+   "color": "#2b2d30"
+  },
+  {
+   "type": "cylinder",
+   "radius": 2.6,
+   "height": 6,
+   "at": [
+    -60,
+    -122.5,
+    55.5
+   ],
+   "color": "#1c1c1c",
+   "axis": "y",
+   "segments": 20
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     230,
+     -128,
+     0
+    ],
+    [
+     240,
+     -120,
+     52
+    ]
+   ],
+   "color": "#2b2d30",
+   "width": 2.2
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     250,
+     -128,
+     0
+    ],
+    [
+     240,
+     -120,
+     52
+    ]
+   ],
+   "color": "#2b2d30",
+   "width": 2.2
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     240,
+     -108,
+     0
+    ],
+    [
+     240,
+     -120,
+     52
+    ]
+   ],
+   "color": "#2b2d30",
+   "width": 2.2
+  },
+  {
+   "type": "box",
+   "size": [
+    10,
+    5,
+    7
+   ],
+   "at": [
+    235,
+    -122.5,
+    52
+   ],
+   "color": "#2b2d30"
+  },
+  {
+   "type": "cylinder",
+   "radius": 2.6,
+   "height": 6,
+   "at": [
+    240,
+    -122.5,
+    55.5
+   ],
+   "color": "#1c1c1c",
+   "axis": "y",
+   "segments": 20
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     -60,
+     -122,
+     56
+    ],
+    [
+     40,
+     0,
+     60
+    ]
+   ],
+   "color": "#e07b39",
+   "dashed": true,
+   "width": 2
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     240,
+     -122,
+     56
+    ],
+    [
+     140,
+     0,
+     60
+    ]
+   ],
+   "color": "#3c6fb0",
+   "dashed": true,
+   "width": 2
+  }
+ ]
+}

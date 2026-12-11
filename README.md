@@ -148,14 +148,17 @@ The `/components/` library lists free SketchUp models to download. Each one is t
 
 When the model is also live on 3D Warehouse, add its page link as `warehouseUrl` and the page shows a "View on 3D Warehouse" button. Set `draft: true` to hold a component back.
 
-## Cover photos
+## Cover images
 
-Each article gets a free stock photo from [Pexels](https://www.pexels.com). The photo appears under the article header, on the article's card in lists, and as its social preview image. Pexels photos are free for commercial use. Each photo is credited to its photographer, and the About page credits Pexels.
+Every cover has to tell a reader the topic at a glance. The writer picks one of two kinds per article:
 
-- **Setup:** create a free API key at [pexels.com/api](https://www.pexels.com/api/). Add it under *Settings → Secrets and variables → Actions → Secrets* as `PEXELS_API_KEY`.
-- **Existing articles:** go to *Actions → Add cover photos → Run workflow*. It adds a photo to every article that doesn't have one, then redeploys.
-- **New articles:** the writer suggests an `imageQuery` for each article, and *Generate article* fetches the photo automatically. If the key isn't set, the article still publishes without a photo.
-- **Change a photo:** replace it in **/admin**. To get a different Pexels photo instead, clear the cover image (and edit **Photo search** if you like), then run *Add cover photos* again.
+- **A SketchUp-style render** (`coverScene`) for anything that can be modeled: the stair a tutorial builds, the laptop a buying guide reviews, the window component a technique works on, the room a lighting article lights. *Generate article* saves the scene as `src/content/posts/scenes/<slug>.json`, and `scripts/render-covers.mjs` draws it with three.js in headless Chromium (sky, ground, black edges, red/green/blue axes, sun shadows) into `src/content/posts/images/<slug>.jpg`. The format is documented in `scripts/lib/cover-scene.mjs`.
+- **A stock photo** (`imageQuery`) for software, workflow, business and news articles where a photo of real work fits better. `scripts/add-images.mjs` searches [Pexels](https://www.pexels.com) (free for commercial use, credited on the article) with that specific search, never reuses a photo, and skips stock clichés such as hard hats and blueprints. Needs the `PEXELS_API_KEY` secret ([free key](https://www.pexels.com/api/)).
+
+The writer sees every existing cover (scene descriptions and photo searches) so it doesn't repeat one. If a cover can't be made, the article still publishes without one and the run summary says why.
+
+- **Change a cover:** edit the post's scene file, or its `imageQuery` after clearing `cover`, and run *Actions → Render cover images* (with the slug to replace an existing render). You can also upload your own image in **/admin**; an uploaded cover is never overwritten unless you name its slug.
+- **Preview a render locally:** `npm run covers -- --out /tmp/covers --slug <slug>` renders without touching posts. Needs `npx playwright install chromium` once, or `CHROMIUM_PATH`.
 
 ## Ad zones
 

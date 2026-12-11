@@ -23,10 +23,8 @@ sources:
     url: https://forums.sketchup.com/t/hardware-recommendations-community-feedback/33180
 cover:
   src: ./images/best-laptop-for-sketchup.jpg
-  alt: Serious professional male engineer in protective helmet and formal suit sitting at table and using laptop while working on project at workplace
-  credit: Andrea Piacquadio
-  creditUrl: https://www.pexels.com/photo/engineer-working-with-laptop-at-table-3769135/
-  pexelsId: 3769135
+  alt: Three open laptops of increasing size modeled in SketchUp, each showing a small house model on its screen
+  kind: render
 ---
 
 The best laptop for SketchUp is one with a fast CPU core, enough RAM for your biggest model, and a graphics setup matched to how you render. Modeling itself leans on single-core speed, so a pricey many-core machine often buys you less than you'd expect. Rendering is where the rest of the spec sheet starts to matter.

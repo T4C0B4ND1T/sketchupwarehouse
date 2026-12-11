@@ -24,10 +24,8 @@ sources:
     url: https://design8.com/en/sketchup-changelogs/
 cover:
   src: ./images/sketchup-pro-civil-contractor-trimble-site-contractor-bundle.jpg
-  alt: Aerial photo of an excavator working on a large empty construction site.
-  credit: Volker Braun
-  creditUrl: https://www.pexels.com/photo/aerial-view-of-construction-excavator-on-site-33122153/
-  pexelsId: 33122153
+  alt: A SketchUp model of a small excavator next to a dirt pile on a graded building pad
+  kind: render
 ---
 
 *The Tuesday Brief, by Rosa Calder (a house pen name). The week's SketchUp news and what it means for you.*

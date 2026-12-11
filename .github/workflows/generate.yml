@@ -211,7 +211,16 @@ jobs:
           BALANCE=$(echo "$CREDITS" | jq -r '.balance // "unknown"')
           echo "AI Gateway credit left: \$$BALANCE" | tee -a "$GITHUB_STEP_SUMMARY"
 
+      - name: Render cover image
+        # Draws the article's cover scene, if it has one, as a SketchUp-style model. A failed
+        # render never blocks publishing; the article just has no cover.
+        continue-on-error: true
+        run: |
+          npx playwright install --with-deps chromium
+          node scripts/render-covers.mjs
+
       - name: Add cover photo
+        # For articles the writer gave a photo search instead of a scene.
         env:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
         run: node scripts/add-images.mjs

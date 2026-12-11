@@ -23,10 +23,8 @@ sources:
     url: https://help.sketchup.com/en/sketchup/scaling-your-model-or-parts-your-model
 cover:
   src: ./images/sketchup-import-floor-plan-scale.jpg
-  alt: Architect studying and sketching over detailed architectural blueprints indoors.
-  credit: Ron Lach
-  creditUrl: https://www.pexels.com/photo/close-up-on-man-drawing-on-floor-9616959/
-  pexelsId: 9616959
+  alt: A floor plan image laid flat in SketchUp with a tape-measure line across one wall and the first walls traced up in 3D
+  kind: render
 ---
 
 If your traced floor plan comes out a few inches off, the mistake is almost always the same: you placed the image by eye and started drawing walls on top of it. The fix is to import the plan, then use the Tape Measure tool to tell SketchUp how long one known dimension really is. Everything else on the plan follows.

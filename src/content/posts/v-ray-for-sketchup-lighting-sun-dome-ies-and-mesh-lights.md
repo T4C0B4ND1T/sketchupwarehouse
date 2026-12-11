@@ -29,10 +29,8 @@ sources:
     url: https://novedge.com/blogs/design-news/v-ray-tip-match-v-ray-sun-intensity-to-physical-camera-exposure
 cover:
   src: ./images/v-ray-for-sketchup-lighting-sun-dome-ies-and-mesh-lights.jpg
-  alt: Inviting modern living room featuring a leather sofa, armchair, and a warm fireplace for relaxation.
-  credit: Curtis Adams
-  creditUrl: https://www.pexels.com/photo/cozy-living-room-with-a-fireplace-and-a-carpet-24245758/
-  pexelsId: 24245758
+  alt: A SketchUp room cutaway lit by a sun beam through the window, a pendant light, an IES spotlight cone and a glowing rectangle mesh light
+  kind: render
 ---
 
 For most V-Ray for SketchUp scenes you need three things: the Sun for daylight direction and shadows, a Dome Light (usually with an HDRI) for sky and ambient light, and a few artificial lights such as IES, Rectangle or Mesh lights for interiors. Brightness problems almost always come from stacking lights and then fighting them with multipliers, rather than controlling the camera exposure.

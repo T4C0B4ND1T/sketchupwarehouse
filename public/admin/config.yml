@@ -97,13 +97,14 @@ collections:
         widget: object
         required: false
         collapsed: false
-        hint: 'Upload your own photo, or paste an image link (https://…). Leave empty to get a Pexels photo automatically.'
+        hint: 'Upload your own photo, or paste an image link (https://…). Leave empty to get a SketchUp-style render (from the scene file) or a Pexels photo (from Photo search) automatically.'
         fields:
           - { label: Image, name: src, widget: image }
           - { label: Alt text, name: alt, widget: string, hint: 'Describe the image for screen readers and search engines.' }
           - { label: Credit, name: credit, widget: string, required: false, hint: 'Photographer or source. Leave empty for your own photos.' }
           - { label: Credit link, name: creditUrl, widget: string, required: false, pattern: ['^https?://', 'Must start with http:// or https://'] }
           - { label: Pexels ID, name: pexelsId, widget: hidden }
+          - { label: Kind, name: kind, widget: hidden }
       - label: Body
         name: body
         widget: markdown
@@ -117,7 +118,7 @@ collections:
           - { label: Title, name: title, widget: string }
           - { label: URL, name: url, widget: string, pattern: ['^https?://', 'Must start with http:// or https://'] }
       - { label: Drafted with AI, name: aiAssisted, widget: boolean, default: false, hint: 'Shows the AI-assistance note under the article.' }
-      - { label: Photo search, name: imageQuery, widget: string, required: false, hint: 'Pexels search used when there is no cover image.' }
+      - { label: Photo search, name: imageQuery, widget: string, required: false, hint: "Specific Pexels search used when there is no cover image and no scene file, e.g. 'designer comparing renders on two monitors'." }
       - { label: Topic ID, name: topicId, widget: hidden }
 
   # The list the automated writer takes topics from (scripts/generate-post.mjs),

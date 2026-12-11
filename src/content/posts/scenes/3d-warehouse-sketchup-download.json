@@ -1,0 +1,191 @@
+{
+ "alt": "A downloaded SketchUp sofa and side table sitting under a large orange download arrow",
+ "view": {
+  "azimuth": 24,
+  "elevation": 14
+ },
+ "axes": false,
+ "objects": [
+  {
+   "type": "box",
+   "size": [
+    84,
+    34,
+    16
+   ],
+   "at": [
+    0,
+    0,
+    2
+   ],
+   "color": "#7a8c6e"
+  },
+  {
+   "type": "box",
+   "size": [
+    84,
+    9,
+    18
+   ],
+   "at": [
+    0,
+    25,
+    18
+   ],
+   "color": "#7a8c6e"
+  },
+  {
+   "type": "box",
+   "size": [
+    7,
+    34,
+    9
+   ],
+   "at": [
+    0,
+    0,
+    18
+   ],
+   "color": "#7a8c6e"
+  },
+  {
+   "type": "box",
+   "size": [
+    7,
+    34,
+    9
+   ],
+   "at": [
+    77,
+    0,
+    18
+   ],
+   "color": "#7a8c6e"
+  },
+  {
+   "type": "box",
+   "size": [
+    70,
+    25,
+    4
+   ],
+   "at": [
+    7,
+    0,
+    18
+   ],
+   "color": "#7f91a5"
+  },
+  {
+   "type": "box",
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "at": [
+    2,
+    2,
+    0
+   ],
+   "color": "#2b2d30"
+  },
+  {
+   "type": "box",
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "at": [
+    80,
+    2,
+    0
+   ],
+   "color": "#2b2d30"
+  },
+  {
+   "type": "box",
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "at": [
+    2,
+    30,
+    0
+   ],
+   "color": "#2b2d30"
+  },
+  {
+   "type": "box",
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "at": [
+    80,
+    30,
+    0
+   ],
+   "color": "#2b2d30"
+  },
+  {
+   "type": "box",
+   "size": [
+    20,
+    20,
+    22
+   ],
+   "at": [
+    92,
+    8,
+    0
+   ],
+   "color": "#7b5434"
+  },
+  {
+   "type": "prism",
+   "plane": "xz",
+   "points": [
+    [
+     30,
+     110
+    ],
+    [
+     54,
+     110
+    ],
+    [
+     54,
+     80
+    ],
+    [
+     68,
+     80
+    ],
+    [
+     42,
+     52
+    ],
+    [
+     16,
+     80
+    ],
+    [
+     30,
+     80
+    ]
+   ],
+   "height": 14,
+   "at": [
+    0,
+    10,
+    0
+   ],
+   "color": "#e07b39"
+  }
+ ]
+}

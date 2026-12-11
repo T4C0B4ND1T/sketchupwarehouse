@@ -1,9 +1,9 @@
 #!/usr/bin/env node
 // Adds a cover photo to every post that doesn't have one yet.
 //
-// For each post in src/content/posts/ without `cover`, it searches Pexels
-// (free stock photos, commercial use allowed) with the post's `imageQuery`,
-// or a category default when there isn't one. It picks a landscape photo no
+// For each post in src/content/posts/ without `cover` or a cover scene, it
+// searches Pexels (free stock photos, commercial use allowed) with the post's
+// `imageQuery`, skipping stock clichés. It picks a landscape photo no
 // other post uses, saves a 1600px JPEG to src/content/posts/images/, and
 // writes `cover` (image, alt text, photographer credit) into the front matter.
 //
@@ -23,14 +23,12 @@ const API = process.env.PEXELS_API_BASE || 'https://api.pexels.com/v1';
 const KEY = process.env.PEXELS_API_KEY;
 const dryRun = process.argv.includes('--dry-run');
 
-// Used when a post has no imageQuery of its own.
-const CATEGORY_QUERIES = {
-  tutorials: 'architect working 3d model computer',
-  extensions: 'designer workstation monitors',
-  rendering: 'modern interior design living room',
-  workflows: 'architecture model building',
-  hardware: 'computer workstation desk setup',
-  news: 'modern architecture building',
+// Stock clichés that made every cover look the same. A photo whose
+// description mentions one is skipped unless the search asked for it.
+const CLICHES = ['hard hat', 'helmet', 'safety gear', 'blueprint', 'floor plan', 'construction worker', 'engineer'];
+const cliche = (photo, query) => {
+  const alt = (photo.alt || '').toLowerCase();
+  return CLICHES.some((c) => alt.includes(c) && !query.toLowerCase().includes(c));
 };
 
 function readPost(file) {
@@ -70,11 +68,17 @@ async function main() {
   fs.mkdirSync(IMAGES_DIR, { recursive: true });
 
   let added = 0;
-  for (const post of posts.filter((p) => !p.data.cover)) {
-    const query = post.data.imageQuery || CATEGORY_QUERIES[post.data.category] || 'architecture design';
+  const hasScene = (slug) => fs.existsSync(path.join(POSTS_DIR, 'scenes', `${slug}.json`));
+  for (const post of posts.filter((p) => !p.data.cover && !hasScene(p.slug))) {
+    // No category fallback: a vague search is what produced generic covers.
+    const query = post.data.imageQuery;
+    if (!query) {
+      console.error(`[images] ${post.slug}: no imageQuery or cover scene; skipping`);
+      continue;
+    }
     const photos = await search(query);
-    // Prefer genuinely wide photos that no other post uses.
-    const photo = photos.find((ph) => !used.has(ph.id) && ph.width >= 1600 && ph.width / ph.height >= 1.3);
+    // Wide photos that no other post uses and that aren't stock clichés.
+    const photo = photos.find((ph) => !used.has(ph.id) && ph.width >= 1600 && ph.width / ph.height >= 1.3 && !cliche(ph, query));
     if (!photo) {
       console.error(`[images] no unused photo for "${query}" (${post.slug}); skipping`);
       continue;
@@ -87,6 +91,7 @@ async function main() {
       credit: photo.photographer,
       creditUrl: photo.url,
       pexelsId: photo.id,
+      kind: 'photo',
     };
     console.error(`[images] ${post.slug}: "${query}" → ${photo.url} (${photo.photographer})`);
     if (dryRun) continue;

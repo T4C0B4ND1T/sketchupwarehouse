@@ -1,0 +1,136 @@
+{
+ "alt": "A row of SketchUp material preview spheres on plinths: wood, brushed metal, glass, concrete and fabric",
+ "view": {
+  "azimuth": 12,
+  "elevation": 12
+ },
+ "axes": false,
+ "objects": [
+  {
+   "type": "box",
+   "size": [
+    16,
+    16,
+    6
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "color": "#e9e6df"
+  },
+  {
+   "type": "sphere",
+   "radius": 7,
+   "at": [
+    8,
+    8,
+    13
+   ],
+   "color": "#b9875a",
+   "edges": false
+  },
+  {
+   "type": "box",
+   "size": [
+    16,
+    16,
+    6
+   ],
+   "at": [
+    22,
+    0,
+    0
+   ],
+   "color": "#e9e6df"
+  },
+  {
+   "type": "sphere",
+   "radius": 7,
+   "at": [
+    30,
+    8,
+    13
+   ],
+   "color": "#b8c0c8",
+   "edges": false
+  },
+  {
+   "type": "box",
+   "size": [
+    16,
+    16,
+    6
+   ],
+   "at": [
+    44,
+    0,
+    0
+   ],
+   "color": "#e9e6df"
+  },
+  {
+   "type": "sphere",
+   "radius": 7,
+   "at": [
+    52,
+    8,
+    13
+   ],
+   "color": "#7fa9c9",
+   "edges": false,
+   "opacity": 0.55
+  },
+  {
+   "type": "box",
+   "size": [
+    16,
+    16,
+    6
+   ],
+   "at": [
+    66,
+    0,
+    0
+   ],
+   "color": "#e9e6df"
+  },
+  {
+   "type": "sphere",
+   "radius": 7,
+   "at": [
+    74,
+    8,
+    13
+   ],
+   "color": "#b8b6ae",
+   "edges": false
+  },
+  {
+   "type": "box",
+   "size": [
+    16,
+    16,
+    6
+   ],
+   "at": [
+    88,
+    0,
+    0
+   ],
+   "color": "#e9e6df"
+  },
+  {
+   "type": "sphere",
+   "radius": 7,
+   "at": [
+    96,
+    8,
+    13
+   ],
+   "color": "#8b5e83",
+   "edges": false
+  }
+ ]
+}

@@ -27,10 +27,8 @@ sources:
     url: https://forums.sketchup.com/t/signed-unsigned-extensions/37653
 cover:
   src: ./images/where-to-find-sketchup-plugins-extension-warehouse-vs-sketchucation-and-others.jpg
-  alt: A man wearing headphones focused on typing at his laptop in a contemporary office setting.
-  credit: cottonbro studio
-  creditUrl: https://www.pexels.com/photo/bearded-man-in-plaid-shirt-using-laptop-6803549/
-  pexelsId: 6803549
+  alt: Two small shop buildings with striped awnings side by side in SketchUp, one for official and one for community extension stores
+  kind: render
 ---
 
 Start with the Extension Warehouse. It's the official store, it installs from inside SketchUp, and it's the safest default. Go to SketchUcation or a developer's own site only when the extension you want isn't in the Warehouse, and treat anything else as "read before you install."

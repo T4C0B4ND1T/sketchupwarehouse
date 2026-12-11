@@ -1,0 +1,206 @@
+{
+ "alt": "The same SketchUp house twice, plain white on the left and fully colored on the right, joined by a dashed live-sync link",
+ "view": {
+  "azimuth": 20,
+  "elevation": 14
+ },
+ "objects": [
+  {
+   "type": "box",
+   "size": [
+    160,
+    130,
+    100
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "color": "#f4f4f0"
+  },
+  {
+   "type": "prism",
+   "plane": "yz",
+   "points": [
+    [
+     -8,
+     98
+    ],
+    [
+     138,
+     98
+    ],
+    [
+     65,
+     160
+    ]
+   ],
+   "height": 176,
+   "at": [
+    -8,
+    0,
+    0
+   ],
+   "color": "#e2e2e2"
+  },
+  {
+   "type": "box",
+   "size": [
+    36,
+    1,
+    80
+   ],
+   "at": [
+    35.2,
+    -1,
+    0
+   ],
+   "color": "#7b5434"
+  },
+  {
+   "type": "box",
+   "size": [
+    40,
+    1,
+    44
+   ],
+   "at": [
+    96,
+    -1,
+    36
+   ],
+   "color": "#7fa9c9"
+  },
+  {
+   "type": "box",
+   "size": [
+    160,
+    130,
+    100
+   ],
+   "at": [
+    300,
+    0,
+    0
+   ],
+   "color": "#e9c48f"
+  },
+  {
+   "type": "prism",
+   "plane": "yz",
+   "points": [
+    [
+     -8,
+     98
+    ],
+    [
+     138,
+     98
+    ],
+    [
+     65,
+     160
+    ]
+   ],
+   "height": 176,
+   "at": [
+    292,
+    0,
+    0
+   ],
+   "color": "#7a4b3a"
+  },
+  {
+   "type": "box",
+   "size": [
+    36,
+    1,
+    80
+   ],
+   "at": [
+    335.2,
+    -1,
+    0
+   ],
+   "color": "#7b5434"
+  },
+  {
+   "type": "box",
+   "size": [
+    40,
+    1,
+    44
+   ],
+   "at": [
+    396,
+    -1,
+    36
+   ],
+   "color": "#7fa9c9"
+  },
+  {
+   "type": "cylinder",
+   "radius": 5,
+   "height": 85.5,
+   "at": [
+    490,
+    90,
+    0
+   ],
+   "color": "#6b4a32",
+   "segments": 10
+  },
+  {
+   "type": "sphere",
+   "radius": 57,
+   "at": [
+    490,
+    90,
+    125.4
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     175,
+     65,
+     140
+    ],
+    [
+     285,
+     65,
+     140
+    ]
+   ],
+   "color": "#e07b39",
+   "dashed": true,
+   "width": 3
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     275,
+     55,
+     146
+    ],
+    [
+     285,
+     65,
+     140
+    ],
+    [
+     275,
+     75,
+     134
+    ]
+   ],
+   "color": "#e07b39",
+   "width": 3
+  }
+ ]
+}

@@ -25,10 +25,8 @@ sources:
     url: https://extensions.sketchup.com/extension/606f2587-2b62-4405-a0f9-74c228dda6ed/lumion-view-and-live-sync
 cover:
   src: ./images/lumion-livesync-for-sketchup-setup-and-workflow.jpg
-  alt: Side view of concentrated adult female with short hair and eyeglasses writing down ideas while working on project at table with computer in modern office
-  credit: https://kaboompics.com/
-  creditUrl: https://www.pexels.com/photo/focused-woman-editing-paper-documents-during-work-at-desk-with-computer-4491453/
-  pexelsId: 4491453
+  alt: Two monitors on a desk modeled in SketchUp, the left showing a plain white model and the right the same model in color, linked by a live-sync line
+  kind: render
 ---
 
 Lumion LiveSync keeps an open SketchUp model connected to Lumion, so changes you make in SketchUp appear in Lumion while you work. It needs a Lumion plan that includes it (Lumion describes it as a Lumion Pro feature), and the right plugin build depends on your SketchUp version. This guide covers the workflow rather than just the install; for troubleshooting and reconnecting saved projects, see our [LiveSync setup, versions and fixes](/blog/lumion-livesync-with-sketchup-setup-versions-and-fixes/) article.

@@ -25,10 +25,8 @@ sources:
     url: https://forum.enscape3d.com/index.php?thread/1941-texture-maps/
 cover:
   src: ./images/enscape-materials-in-sketchup-the-settings-that-actually-matter.jpg
-  alt: Hands selecting and comparing textile and wood samples for interior design.
-  credit: cottonbro studio
-  creditUrl: https://www.pexels.com/photo/hand-of-a-person-holding-wooden-plank-samples-6583355/
-  pexelsId: 6583355
+  alt: "A row of SketchUp material preview spheres on plinths: wood, brushed metal, glass, concrete and fabric"
+  kind: render
 ---
 
 SketchUp's own material editor only gets you as far as a color or an image and an opacity value. In Enscape, the settings that make a render look real live in a separate Enscape Material Editor: albedo, roughness, bump or normal maps, and a handful of special material types such as water and grass. This guide covers the settings worth your time and the ones you can mostly leave alone.

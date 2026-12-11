@@ -1,0 +1,171 @@
+{
+ "alt": "A SketchUp model of a straight wooden staircase with 12 treads, closed risers and two sloped stringers",
+ "view": {
+  "azimuth": 62,
+  "elevation": 16
+ },
+ "objects": [
+  {
+   "type": "box",
+   "size": [
+    36,
+    11,
+    7.5
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "color": "#f4f4f0",
+   "repeat": {
+    "count": 12,
+    "step": [
+     0,
+     11,
+     7.5
+    ]
+   },
+   "edges": true
+  },
+  {
+   "type": "box",
+   "size": [
+    38,
+    12,
+    1.25
+   ],
+   "at": [
+    -1,
+    -1,
+    7.5
+   ],
+   "color": "#b9875a",
+   "repeat": {
+    "count": 12,
+    "step": [
+     0,
+     11,
+     7.5
+    ]
+   }
+  },
+  {
+   "type": "prism",
+   "plane": "yz",
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     11,
+     0
+    ],
+    [
+     132,
+     82.5
+    ],
+    [
+     132,
+     99
+    ],
+    [
+     0,
+     9
+    ]
+   ],
+   "height": 1.5,
+   "at": [
+    -2.5,
+    0,
+    0
+   ],
+   "color": "#d9d2c4"
+  },
+  {
+   "type": "prism",
+   "plane": "yz",
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     11,
+     0
+    ],
+    [
+     132,
+     82.5
+    ],
+    [
+     132,
+     99
+    ],
+    [
+     0,
+     9
+    ]
+   ],
+   "height": 1.5,
+   "at": [
+    37,
+    0,
+    0
+   ],
+   "color": "#d9d2c4"
+  },
+  {
+   "type": "box",
+   "size": [
+    1.5,
+    1.5,
+    36
+   ],
+   "at": [
+    37,
+    2,
+    9
+   ],
+   "color": "#3b3b3b",
+   "repeat": {
+    "count": 6,
+    "step": [
+     0,
+     22,
+     15
+    ]
+   }
+  },
+  {
+   "type": "prism",
+   "plane": "yz",
+   "points": [
+    [
+     0,
+     44
+    ],
+    [
+     132,
+     134
+    ],
+    [
+     132,
+     136.5
+    ],
+    [
+     0,
+     46.5
+    ]
+   ],
+   "height": 2.5,
+   "at": [
+    36.5,
+    0,
+    0
+   ],
+   "color": "#b9875a"
+  }
+ ]
+}

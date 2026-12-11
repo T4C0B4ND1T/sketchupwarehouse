@@ -24,10 +24,8 @@ sources:
     url: https://dev.epicgames.com/documentation/en-us/unreal-engine/datasmith-exporter-plugin-release-notes-for-unreal-engine
 cover:
   src: ./images/twinmotion-20262-preview-skp-import-changes-for-sketchup-users.jpg
-  alt: Three architects in office reviewing blueprints, showcasing teamwork and professional attire.
-  credit: Gustavo Fring
-  creditUrl: https://www.pexels.com/photo/men-reviewing-architectonic-plans-together-6285157/
-  pexelsId: 6285157
+  alt: A SketchUp house with an attached garage and a car parked in the driveway, ready to import into Twinmotion
+  kind: render
 ---
 
 If you send SketchUp models to Twinmotion, the 2026.2 Preview changes how files come in. Interchange is now the only import pipeline, SKP is one of its four supported formats, and five older formats (3DS, C4D, DAE, DXF, STL) are removed. Your .skp workflow survives, but anything you did through the legacy importer needs a second look before you upgrade a live project.

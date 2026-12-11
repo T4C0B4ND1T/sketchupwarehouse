@@ -25,10 +25,8 @@ sources:
     url: https://help.sketchup.com/en/sketchup/modeling-complex-3d-shapes-solid-tools
 cover:
   src: ./images/sketchup-solid-for-3d-printing.jpg
-  alt: Detailed view of a 3D printer, highlighting the printing process and technological innovation.
-  credit: Jakub Zerdzicki
-  creditUrl: https://www.pexels.com/photo/close-up-of-3d-printer-in-action-33977799/
-  pexelsId: 33977799
+  alt: A 3D printer modeled in SketchUp printing a small solid house model on its build plate
+  kind: render
 ---
 
 If you exported an STL straight from a model that looks fine on screen and your slicer complained, the likely mistake is that the geometry was never solid. A printer needs a closed, watertight volume, and SketchUp will happily let you draw something that only looks like one.

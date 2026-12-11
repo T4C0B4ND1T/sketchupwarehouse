@@ -26,10 +26,8 @@ imageQuery: architect presenting building visualization to client
 topicId: lumion-vs-enscape-for-sketchup-users
 cover:
   src: ./images/lumion-vs-enscape-for-sketchup-users.jpg
-  alt: Two architects in suits and hard hats discussing architectural plans on a flipchart.
-  credit: Gustavo Fring
-  creditUrl: https://www.pexels.com/photo/two-men-wearing-safety-helmet-while-looking-6285137/
-  pexelsId: 6285137
+  alt: Two camera tripods pointed at the same SketchUp house from opposite sides, comparing two renderers
+  kind: render
 ---
 
 If you want to keep modeling in SketchUp and glance at a rendered view the whole time, Enscape fits that habit best. If you want a separate scene where you build a polished environment with lots of vegetation, water, weather and animation, Lumion is the stronger fit. Both work with SketchUp, and neither is the right answer for everyone, so here is what it depends on.

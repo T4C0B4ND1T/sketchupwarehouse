@@ -25,10 +25,8 @@ sources:
     url: https://forums.sketchup.com/t/solid-inspector-thinks-faces-are-reversed-when-they-are-not/181865
 cover:
   src: ./images/sketchup-reversed-faces.jpg
-  alt: A close-up shot of a 3D printer in a vibrant and modern workshop environment.
-  credit: Jakub Zerdzicki
-  creditUrl: https://www.pexels.com/photo/high-tech-3d-printer-in-modern-workshop-30482193/
-  pexelsId: 30482193
+  alt: A SketchUp house massing where some faces show the blue-grey back face color because they are reversed
+  kind: render
 ---
 
 If you are leaving blue faces in a model because "it looks fine with the textures on," that is the mistake to fix first. Blue means you are looking at the back of a face, and that can cause gaps in color, trouble in rendering software and failed 3D prints. The fix is quick: find the backward faces, flip them, and build the habit of checking orientation before you export.

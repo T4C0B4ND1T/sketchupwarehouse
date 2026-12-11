@@ -25,10 +25,8 @@ sources:
     url: https://forums.sketchup.com/t/i-dont-see-from-contours-as-an-option-in-the-sandbox-tools-menu/288085
 cover:
   src: ./images/sketchup-sandbox-terrain.jpg
-  alt: Aerial view showing a construction site with leveled ground, road, and surrounding forest in Panauti, Nepal.
-  credit: Raju Shrestha
-  creditUrl: https://www.pexels.com/photo/pile-of-stones-on-a-leveled-area-by-the-road-20434948/
-  pexelsId: 20434948
+  alt: A SketchUp Sandbox terrain mesh of rolling hills with a flat pad stamped in for a small house
+  kind: render
 ---
 
 If your terrain looks like a pile of faceted triangles with a building floating or sinking in it, the usual cause is that the contour lines were never raised to their real elevations, or the building was never stamped into the ground. The Sandbox tools fix both, and they are built into SketchUp. This guide builds a terrain surface two ways, then stamps a flat pad for a building.

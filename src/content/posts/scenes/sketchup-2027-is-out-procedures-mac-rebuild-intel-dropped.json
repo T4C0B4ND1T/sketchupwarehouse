@@ -1,0 +1,216 @@
+{
+ "alt": "A thin laptop next to an editable procedural column in SketchUp, selected in blue with its Follow Me path shown dashed",
+ "view": {
+  "azimuth": 24,
+  "elevation": 14
+ },
+ "axes": false,
+ "objects": [
+  {
+   "type": "box",
+   "size": [
+    14,
+    9.5,
+    0.7
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "color": "#c8ccd0"
+  },
+  {
+   "type": "face",
+   "points": [
+    [
+     1,
+     1.2,
+     0.71
+    ],
+    [
+     13,
+     1.2,
+     0.71
+    ],
+    [
+     13,
+     5.2250000000000005,
+     0.71
+    ],
+    [
+     1,
+     5.2250000000000005,
+     0.71
+    ]
+   ],
+   "color": "#2b2d30"
+  },
+  {
+   "type": "face",
+   "points": [
+    [
+     4.8999999999999995,
+     5.89,
+     0.71
+    ],
+    [
+     9.1,
+     5.89,
+     0.71
+    ],
+    [
+     9.1,
+     8.55,
+     0.71
+    ],
+    [
+     4.8999999999999995,
+     8.55,
+     0.71
+    ]
+   ],
+   "color": "#c4c9ce"
+  },
+  {
+   "type": "prism",
+   "plane": "yz",
+   "points": [
+    [
+     9.5,
+     0.7
+    ],
+    [
+     9.8,
+     0.7
+    ],
+    [
+     12.13584188205025,
+     9.417480582258841
+    ],
+    [
+     11.83584188205025,
+     9.417480582258841
+    ]
+   ],
+   "height": 14,
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "color": "#c8ccd0"
+  },
+  {
+   "type": "face",
+   "points": [
+    [
+     0.6,
+     9.58699513574706,
+     1.279555495773441
+    ],
+    [
+     13.4,
+     9.58699513574706,
+     1.279555495773441
+    ],
+    [
+     13.4,
+     11.638136068184536,
+     8.934517669114307
+    ],
+    [
+     0.6,
+     11.638136068184536,
+     8.934517669114307
+    ]
+   ],
+   "color": "#9cc3e4"
+  },
+  {
+   "type": "cylinder",
+   "radius": 3,
+   "height": 1,
+   "at": [
+    22,
+    5,
+    0
+   ],
+   "color": "#fbfbf8",
+   "selected": true
+  },
+  {
+   "type": "cylinder",
+   "radius": 2.4,
+   "height": 1,
+   "at": [
+    22,
+    5,
+    1
+   ],
+   "color": "#fbfbf8",
+   "radiusTop": 1.6,
+   "selected": true
+  },
+  {
+   "type": "cylinder",
+   "radius": 1.4,
+   "height": 11,
+   "at": [
+    22,
+    5,
+    2
+   ],
+   "color": "#fbfbf8",
+   "radiusTop": 1.2,
+   "selected": true,
+   "segments": 16
+  },
+  {
+   "type": "cylinder",
+   "radius": 1.6,
+   "height": 0.8,
+   "at": [
+    22,
+    5,
+    13
+   ],
+   "color": "#fbfbf8",
+   "radiusTop": 2.6,
+   "selected": true
+  },
+  {
+   "type": "box",
+   "size": [
+    5.6,
+    5.6,
+    0.8
+   ],
+   "at": [
+    19.2,
+    2.2,
+    13.8
+   ],
+   "color": "#fbfbf8",
+   "selected": true
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     22,
+     5,
+     0
+    ],
+    [
+     22,
+     5,
+     14.6
+    ]
+   ],
+   "color": "#c0392b",
+   "dashed": true,
+   "width": 1.4
+  }
+ ]
+}

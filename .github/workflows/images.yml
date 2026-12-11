@@ -1,9 +1,22 @@
-name: Add cover photos
+name: Render cover images
 
-# Run by hand to add Pexels cover photos to every article that doesn't have one
-# yet (new articles get theirs automatically in "Generate article").
+# Also fetches Pexels photos for articles that use a photo search instead of a scene.
+
+# Run by hand to (re)draw article covers from their scenes in
+# src/content/posts/scenes/. New articles get theirs automatically in
+# "Generate article". Leave "slugs" empty to render every post whose cover
+# isn't a render yet; "all" redraws every scene (after a renderer change).
 on:
   workflow_dispatch:
+    inputs:
+      slugs:
+        description: Only these posts (comma-separated slugs)
+        required: false
+        default: ''
+      all:
+        description: Redraw every scene
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -28,13 +41,22 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - run: npx playwright install --with-deps chromium
+
+      - name: Render covers
+        env:
+          SLUGS: ${{ inputs.slugs }}
+          ALL: ${{ inputs.all }}
+        run: |
+          ARGS=""
+          if [ -n "$SLUGS" ]; then ARGS="--slug $SLUGS"; elif [ "$ALL" = "true" ]; then ARGS="--all"; fi
+          node scripts/render-covers.mjs $ARGS --strict
 
       - name: Fetch cover photos
+        # Articles that use a stock photo search (imageQuery) instead of a scene.
         env:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
-        run: |
-          if [ -z "$PEXELS_API_KEY" ]; then echo "::error::Add the PEXELS_API_KEY secret first"; exit 1; fi
-          node scripts/add-images.mjs
+        run: node scripts/add-images.mjs
 
       - name: Verify the site still builds
         run: npm run build
@@ -46,7 +68,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add src/content/posts
           if git diff --cached --quiet; then echo "changed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
-          git commit -m "Add cover photos"
+          git commit -m "Render cover images"
           git push origin "HEAD:${{ github.event.repository.default_branch }}"
           echo "changed=true" >> "$GITHUB_OUTPUT"
 

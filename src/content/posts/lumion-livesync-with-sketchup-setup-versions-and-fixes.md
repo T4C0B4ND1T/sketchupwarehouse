@@ -24,10 +24,8 @@ sources:
     url: https://extensions.sketchup.com/extension/606f2587-2b62-4405-a0f9-74c228dda6ed/lumion-view-and-live-sync
 cover:
   src: ./images/lumion-livesync-with-sketchup-setup-versions-and-fixes.jpg
-  alt: An architect reviews detailed house designs on dual monitors in a modern office setting.
-  credit: Grove Brands
-  creditUrl: https://www.pexels.com/photo/architect-working-on-a-computer-15764116/
-  pexelsId: 15764116
+  alt: The same SketchUp house twice, plain white on the left and fully colored on the right, joined by a dashed live-sync link
+  kind: render
 ---
 
 Lumion LiveSync is a free SketchUp extension that links your open SketchUp model to Lumion, so geometry, materials and the camera update in Lumion while you keep modeling. It runs on Windows only, and which build you need depends on your SketchUp and Lumion versions.

@@ -29,10 +29,8 @@ sources:
     url: https://help.autodesk.com/cloudhelp/2016/ENU/Revit-Model/files/GUID-6DDC1D52-E847-4835-8F9A-466531E5FD29.htm
 cover:
   src: ./images/revit-families-vs-sketchup-components-what-carries-over.jpg
-  alt: Hands of an architect analyzing blueprints and financial graphs at a desk.
-  credit: Gustavo Fring
-  creditUrl: https://www.pexels.com/photo/architects-discussing-bluep-6285150/
-  pexelsId: 6285150
+  alt: A SketchUp wall with a door and two windows, the door selected in blue as a component, the way Revit treats it as a family
+  kind: render
 ---
 
 A Revit family and a SketchUp component both let you define an object once and place it many times, but that's where the similarity ends. A family is a parametric, categorized BIM element with types. A component is a reusable chunk of geometry that only becomes parametric if you add Dynamic Component attributes. Moving from Revit to SketchUp, the geometry and identity survive well. Moving from SketchUp to Revit, expect geometry, not behavior.

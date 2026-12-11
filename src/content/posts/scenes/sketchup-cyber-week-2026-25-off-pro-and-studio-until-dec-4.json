@@ -1,0 +1,142 @@
+{
+ "alt": "A wrapped gift box with a ribbon and bow next to a price tag, modeled in SketchUp",
+ "view": {
+  "azimuth": 28,
+  "elevation": 20
+ },
+ "axes": false,
+ "objects": [
+  {
+   "type": "box",
+   "size": [
+    40,
+    40,
+    30
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "color": "#3c6fb0"
+  },
+  {
+   "type": "box",
+   "size": [
+    44,
+    44,
+    6
+   ],
+   "at": [
+    -2,
+    -2,
+    30
+   ],
+   "color": "#3c6fb0"
+  },
+  {
+   "type": "box",
+   "size": [
+    6,
+    44.4,
+    36.4
+   ],
+   "at": [
+    17,
+    -2.2,
+    0
+   ],
+   "color": "#f2c94c"
+  },
+  {
+   "type": "box",
+   "size": [
+    44.4,
+    6,
+    36.4
+   ],
+   "at": [
+    -2.2,
+    17,
+    0
+   ],
+   "color": "#f2c94c"
+  },
+  {
+   "type": "sphere",
+   "radius": 6,
+   "at": [
+    14,
+    20,
+    39
+   ],
+   "color": "#f2c94c",
+   "scale": [
+    1.3,
+    0.6,
+    0.8
+   ],
+   "edges": false
+  },
+  {
+   "type": "sphere",
+   "radius": 6,
+   "at": [
+    26,
+    20,
+    39
+   ],
+   "color": "#f2c94c",
+   "scale": [
+    1.3,
+    0.6,
+    0.8
+   ],
+   "edges": false
+  },
+  {
+   "type": "prism",
+   "plane": "xy",
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     22,
+     0
+    ],
+    [
+     30,
+     7
+    ],
+    [
+     22,
+     14
+    ],
+    [
+     0,
+     14
+    ]
+   ],
+   "height": 0.6,
+   "at": [
+    52,
+    -6,
+    0
+   ],
+   "color": "#c0392b"
+  },
+  {
+   "type": "cylinder",
+   "radius": 1.6,
+   "height": 0.7,
+   "at": [
+    75,
+    1,
+    0
+   ],
+   "color": "#fbfbf8"
+  }
+ ]
+}

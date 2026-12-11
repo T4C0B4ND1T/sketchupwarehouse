@@ -26,10 +26,8 @@ sources:
     url: https://help.sketchup.com/en/release-notes
 cover:
   src: ./images/whats-new-in-sketchup-20262-analysis-hub-layout-and-more.jpg
-  alt: Architect focused on designing a detailed architectural model indoors under soft lighting.
-  credit: Ron Lach
-  creditUrl: https://www.pexels.com/photo/architect-working-on-model-9618131/
-  pexelsId: 9618131
+  alt: A SketchUp building casting long shadows with the sun path arc drawn above it, for the Analysis Hub shadow study
+  kind: render
 ---
 
 SketchUp 2026.2, released on May 19, 2026, is the current feature release of SketchUp Desktop. Its headline additions are a new Analysis Hub with Advanced Shadows, a faster shadow system, LayOut's new graphics engine turned on by default, and clipping masks for groups in LayOut. Patch 2026.1.3 and the 2026.1 release sit behind it in the official release notes index.

@@ -1,0 +1,400 @@
+{
+ "alt": "A SketchUp wall with a window component glued into its cut opening, the component selected in blue with its own red, green and blue axes at the corner",
+ "view": {
+  "azimuth": 26,
+  "elevation": 10,
+  "fill": 0.9
+ },
+ "axes": false,
+ "objects": [
+  {
+   "type": "box",
+   "size": [
+    35,
+    6,
+    90
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "color": "#efe9dc",
+   "edges": false
+  },
+  {
+   "type": "box",
+   "size": [
+    40,
+    6,
+    28
+   ],
+   "at": [
+    35,
+    0,
+    0
+   ],
+   "color": "#efe9dc",
+   "edges": false
+  },
+  {
+   "type": "box",
+   "size": [
+    40,
+    6,
+    12
+   ],
+   "at": [
+    35,
+    0,
+    78
+   ],
+   "color": "#efe9dc",
+   "edges": false
+  },
+  {
+   "type": "box",
+   "size": [
+    35,
+    6,
+    90
+   ],
+   "at": [
+    75,
+    0,
+    0
+   ],
+   "color": "#efe9dc",
+   "edges": false
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     110,
+     0,
+     0
+    ],
+    [
+     110,
+     0,
+     90
+    ],
+    [
+     0,
+     0,
+     90
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "color": "#1c1c1c",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     35,
+     0,
+     28
+    ],
+    [
+     75,
+     0,
+     28
+    ],
+    [
+     75,
+     0,
+     78
+    ],
+    [
+     35,
+     0,
+     78
+    ],
+    [
+     35,
+     0,
+     28
+    ]
+   ],
+   "color": "#1c1c1c",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     0,
+     6,
+     0
+    ],
+    [
+     110,
+     6,
+     0
+    ],
+    [
+     110,
+     6,
+     90
+    ],
+    [
+     0,
+     6,
+     90
+    ],
+    [
+     0,
+     6,
+     0
+    ]
+   ],
+   "color": "#1c1c1c",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     35,
+     6,
+     28
+    ],
+    [
+     75,
+     6,
+     28
+    ],
+    [
+     75,
+     6,
+     78
+    ],
+    [
+     35,
+     6,
+     78
+    ],
+    [
+     35,
+     6,
+     28
+    ]
+   ],
+   "color": "#1c1c1c",
+   "width": 1
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     110,
+     0,
+     90
+    ],
+    [
+     110,
+     6,
+     90
+    ]
+   ],
+   "color": "#1c1c1c"
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     0,
+     0,
+     90
+    ],
+    [
+     0,
+     6,
+     90
+    ]
+   ],
+   "color": "#1c1c1c"
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     110,
+     0,
+     0
+    ],
+    [
+     110,
+     6,
+     0
+    ]
+   ],
+   "color": "#1c1c1c"
+  },
+  {
+   "type": "box",
+   "size": [
+    40,
+    3,
+    2.5
+   ],
+   "at": [
+    35,
+    1.5,
+    28
+   ],
+   "color": "#fbfbf8",
+   "selected": true
+  },
+  {
+   "type": "box",
+   "size": [
+    40,
+    3,
+    2.5
+   ],
+   "at": [
+    35,
+    1.5,
+    75.5
+   ],
+   "color": "#fbfbf8",
+   "selected": true
+  },
+  {
+   "type": "box",
+   "size": [
+    2.5,
+    3,
+    45
+   ],
+   "at": [
+    35,
+    1.5,
+    30.5
+   ],
+   "color": "#fbfbf8",
+   "selected": true
+  },
+  {
+   "type": "box",
+   "size": [
+    2.5,
+    3,
+    45
+   ],
+   "at": [
+    72.5,
+    1.5,
+    30.5
+   ],
+   "color": "#fbfbf8",
+   "selected": true
+  },
+  {
+   "type": "box",
+   "size": [
+    35,
+    3,
+    2
+   ],
+   "at": [
+    37.5,
+    1.5,
+    52
+   ],
+   "color": "#fbfbf8",
+   "selected": true
+  },
+  {
+   "type": "face",
+   "points": [
+    [
+     37.5,
+     3,
+     30.5
+    ],
+    [
+     72.5,
+     3,
+     30.5
+    ],
+    [
+     72.5,
+     3,
+     75.5
+    ],
+    [
+     37.5,
+     3,
+     75.5
+    ]
+   ],
+   "color": "#7fa9c9",
+   "opacity": 0.55
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     35,
+     -1.5,
+     28
+    ],
+    [
+     53,
+     -1.5,
+     28
+    ]
+   ],
+   "color": "#d42020",
+   "width": 3
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     35,
+     -1.5,
+     28
+    ],
+    [
+     35,
+     14,
+     28
+    ]
+   ],
+   "color": "#1a9a1a",
+   "width": 3
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     35,
+     -1.5,
+     28
+    ],
+    [
+     35,
+     -1.5,
+     46
+    ]
+   ],
+   "color": "#2040d0",
+   "width": 3
+  }
+ ]
+}

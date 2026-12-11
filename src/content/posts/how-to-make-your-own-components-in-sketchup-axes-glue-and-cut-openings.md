@@ -24,10 +24,8 @@ sources:
     url: https://prod-aws-help.sketchup.com/sketchup/editing-component
 cover:
   src: ./images/how-to-make-your-own-components-in-sketchup-axes-glue-and-cut-openings.jpg
-  alt: Two architects in hard hats and masks review blueprints during a building project.
-  credit: Thirdman
-  creditUrl: https://www.pexels.com/photo/a-man-and-a-woman-in-hard-hats-looking-at-a-floor-plan-on-a-wall-8482821/
-  pexelsId: 8482821
+  alt: A SketchUp wall with a window component glued into its cut opening, the component selected in blue with its own red, green and blue axes at the corner
+  kind: render
 ---
 
 If you make a component by selecting some geometry and clicking Create without reading the dialog, you will get a component that works but behaves badly. It will land on the wrong corner when you place it, it won't stick to walls, and a window won't cut its own hole. The fix is a few seconds of attention in the Create Component dialog.

@@ -22,10 +22,8 @@ sources:
     url: https://forums.sketchup.com/t/october-2026-developer-meetup/350082
 cover:
   src: ./images/sketchup-end-of-support-2024-ends-jan-31-2027-what-to-do.jpg
-  alt: Young architect at a desk working on blueprint designs under lamp light.
-  credit: Ron Lach
-  creditUrl: https://www.pexels.com/photo/adult-man-sitting-on-chair-by-deck-and-drawing-9617369/
-  pexelsId: 9617369
+  alt: An hourglass with most of its sand run out next to a laptop, modeled in SketchUp, for a version reaching end of support
+  kind: render
 ---
 
 If you are still working in SketchUp 2024, the clock is running: its End of Support date is January 31, 2027, about three and a half months from now. SketchUp's official End of Support page was updated on October 6, 2026, and it is the page to check before you decide whether to upgrade now or later.

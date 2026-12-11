@@ -27,10 +27,8 @@ sources:
     url: https://forums.sketchup.com/t/load-errors-on-startup/33787
 cover:
   src: ./images/how-to-manage-update-and-uninstall-sketchup-extensions.jpg
-  alt: Neatly organized tools hanging on a workshop wall, including hammers and scissors.
-  credit: cottonbro studio
-  creditUrl: https://www.pexels.com/photo/hammer-and-mallets-hanging-on-the-wall-7484795/
-  pexelsId: 7484795
+  alt: A tool chest modeled in SketchUp with its top drawer pulled open, holding colored extension blocks
+  kind: render
 ---
 
 Everything you need to manage SketchUp extensions lives in the Extension Manager, under **Extensions > Extension Manager**. Disable an extension when you want it off but intact, uninstall it when you're done with it, and update through the Manage tab. If something fails to load, the Ruby Console will tell you why.
