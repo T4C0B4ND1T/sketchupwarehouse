@@ -47,9 +47,9 @@ All monetization settings are **repository variables** (*Settings → Secrets an
 | `PUBLIC_NEWSLETTER_ACTION` | Form endpoint from a free newsletter tool (Buttondown, MailerLite, Kit). Shows a signup box. |
 | `PUBLIC_CF_ANALYTICS_TOKEN` or `PUBLIC_GA4_ID` | Free analytics. |
 | `PUBLIC_CONTACT_EMAIL` | Shown on the Contact and Privacy pages. |
-| `ARTICLE_ENGINE` | `claude-code` (default, the Claude Code agent) or `api` (one Claude API call, through the gateway when `AI_GATEWAY_API_KEY` is set, otherwise `ANTHROPIC_API_KEY`). |
-| `GATEWAY_DAYS` | Weekdays (UTC) whose scheduled article is written on Vercel AI Gateway, default `mon,wed`. Use e.g. `mon,tue,wed,thu,fri` for all of them (about $3–4.50/mo), or `wed` for less. Other runs use your subscription first. |
-| `AI_PROVIDER` | Set to `anthropic` to skip Vercel AI Gateway and use your Claude subscription or Anthropic key directly. |
+| `ARTICLE_ENGINE` | `claude-code` (default, the Claude Code agent) or `api` (one Claude API call, through the gateway when `AI_PROVIDER` is `gateway`, otherwise `ANTHROPIC_API_KEY`). |
+| `GATEWAY_DAYS` | Only with `AI_PROVIDER=gateway`: weekdays (UTC) whose scheduled article is written on Vercel AI Gateway, default `mon,wed`. Use e.g. `mon,tue,wed,thu,fri` for all of them (about $3–4.50/mo), or `wed` for less. Other runs use your subscription first. |
+| `AI_PROVIDER` | Leave unset to write every article with your Claude subscription (or Anthropic key). Set to `gateway` to use Vercel AI Gateway too. That needs purchased gateway credit, because Vercel's free monthly credit doesn't cover any chat model. |
 | `GATEWAY_MODEL` | Model for gateway runs, default `anthropic/claude-sonnet-5.5`. `anthropic/claude-haiku-5.5` costs about a twentieth as much per token, but writes less carefully. |
 | `CLAUDE_CODE_MODEL` | Optional model for Claude Code runs, e.g. `sonnet` to use less of your plan's usage. If unset, your plan's default model is used. |
 | `CLAUDE_MODEL` / `CLAUDE_EFFORT` | API engine only. The model defaults to `claude-opus-5` and effort to `medium`. |
