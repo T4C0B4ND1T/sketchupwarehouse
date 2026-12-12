@@ -26,6 +26,15 @@ const dryRun = process.argv.includes('--dry-run');
 // Stock clichés that made every cover look the same. A photo whose
 // description mentions one is skipped unless the search asked for it.
 const CLICHES = ['hard hat', 'helmet', 'safety gear', 'blueprint', 'floor plan', 'construction worker', 'engineer'];
+// Pexels ranks loosely, so a specific search can still return a generic desk
+// shot. Require the photo's description to share at least two words with the
+// search (compared on their first 5 letters, so "rendered" matches "render").
+const STOP = new Set(['with', 'from', 'into', 'onto', 'over', 'that', 'this', 'their', 'person', 'people', 'using']);
+const words = (s) => new Set((s.toLowerCase().match(/[a-z]{4,}/g) ?? []).filter((w) => !STOP.has(w)).map((w) => w.slice(0, 5)));
+const relevant = (photo, query) => {
+  const alt = words(photo.alt || '');
+  return [...words(query)].filter((w) => alt.has(w)).length >= 2;
+};
 const cliche = (photo, query) => {
   const alt = (photo.alt || '').toLowerCase();
   return CLICHES.some((c) => alt.includes(c) && !query.toLowerCase().includes(c));
@@ -78,9 +87,9 @@ async function main() {
     }
     const photos = await search(query);
     // Wide photos that no other post uses and that aren't stock clichés.
-    const photo = photos.find((ph) => !used.has(ph.id) && ph.width >= 1600 && ph.width / ph.height >= 1.3 && !cliche(ph, query));
+    const photo = photos.find((ph) => !used.has(ph.id) && ph.width >= 1600 && ph.width / ph.height >= 1.3 && !cliche(ph, query) && relevant(ph, query));
     if (!photo) {
-      console.error(`[images] no unused photo for "${query}" (${post.slug}); skipping`);
+      console.error(`[images] no unused, relevant photo for "${query}" (${post.slug}); skipping. Try a different imageQuery or add a cover scene.`);
       continue;
     }
     used.add(photo.id);
