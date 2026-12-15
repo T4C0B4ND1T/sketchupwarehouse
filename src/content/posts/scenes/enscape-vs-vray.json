@@ -1,0 +1,288 @@
+{
+ "alt": "The same SketchUp living room twice: a plain white model, and a rendered version with materials, a window and a spotlight",
+ "view": {
+  "azimuth": 18,
+  "elevation": 18
+ },
+ "axes": false,
+ "objects": [
+  {
+   "type": "box",
+   "size": [
+    120,
+    100,
+    3
+   ],
+   "at": [
+    0,
+    0,
+    -3
+   ],
+   "color": "#e6e6e2"
+  },
+  {
+   "type": "box",
+   "size": [
+    4,
+    100,
+    80
+   ],
+   "at": [
+    -4,
+    0,
+    -3
+   ],
+   "color": "#f4f4f0"
+  },
+  {
+   "type": "box",
+   "size": [
+    120,
+    4,
+    80
+   ],
+   "at": [
+    0,
+    100,
+    -3
+   ],
+   "color": "#f4f4f0"
+  },
+  {
+   "type": "box",
+   "size": [
+    60,
+    24,
+    14
+   ],
+   "at": [
+    30,
+    66,
+    0
+   ],
+   "color": "#f4f4f0"
+  },
+  {
+   "type": "box",
+   "size": [
+    60,
+    6,
+    16
+   ],
+   "at": [
+    30,
+    84,
+    14
+   ],
+   "color": "#f4f4f0"
+  },
+  {
+   "type": "box",
+   "size": [
+    30,
+    18,
+    12
+   ],
+   "at": [
+    45,
+    30,
+    0
+   ],
+   "color": "#f4f4f0"
+  },
+  {
+   "type": "cylinder",
+   "radius": 6,
+   "height": 12,
+   "at": [
+    12,
+    80,
+    0
+   ],
+   "color": "#f4f4f0"
+  },
+  {
+   "type": "sphere",
+   "radius": 10,
+   "at": [
+    12,
+    80,
+    22
+   ],
+   "color": "#f4f4f0",
+   "edges": false
+  },
+  {
+   "type": "box",
+   "size": [
+    120,
+    100,
+    3
+   ],
+   "at": [
+    160,
+    0,
+    -3
+   ],
+   "color": "#b98a5e"
+  },
+  {
+   "type": "box",
+   "size": [
+    4,
+    100,
+    80
+   ],
+   "at": [
+    156,
+    0,
+    -3
+   ],
+   "color": "#e9dcc6"
+  },
+  {
+   "type": "box",
+   "size": [
+    120,
+    4,
+    80
+   ],
+   "at": [
+    160,
+    100,
+    -3
+   ],
+   "color": "#d9c3a0"
+  },
+  {
+   "type": "face",
+   "points": [
+    [
+     185,
+     99.8,
+     25
+    ],
+    [
+     255,
+     99.8,
+     25
+    ],
+    [
+     255,
+     99.8,
+     65
+    ],
+    [
+     185,
+     99.8,
+     65
+    ]
+   ],
+   "color": "#9cc3e4"
+  },
+  {
+   "type": "box",
+   "size": [
+    60,
+    24,
+    14
+   ],
+   "at": [
+    190,
+    66,
+    0
+   ],
+   "color": "#5f7d8c"
+  },
+  {
+   "type": "box",
+   "size": [
+    60,
+    6,
+    16
+   ],
+   "at": [
+    190,
+    84,
+    14
+   ],
+   "color": "#5f7d8c"
+  },
+  {
+   "type": "box",
+   "size": [
+    30,
+    18,
+    12
+   ],
+   "at": [
+    205,
+    30,
+    0
+   ],
+   "color": "#7b5434"
+  },
+  {
+   "type": "box",
+   "size": [
+    80,
+    60,
+    0.4
+   ],
+   "at": [
+    180,
+    22,
+    0
+   ],
+   "color": "#c9b79c",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 6,
+   "height": 12,
+   "at": [
+    172,
+    80,
+    0
+   ],
+   "color": "#b8b6ae"
+  },
+  {
+   "type": "sphere",
+   "radius": 10,
+   "at": [
+    172,
+    80,
+    22
+   ],
+   "color": "#6f9a4f",
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 22,
+   "height": 60,
+   "at": [
+    265,
+    40,
+    0
+   ],
+   "color": "#ffe066",
+   "radiusTop": 1,
+   "opacity": 0.3,
+   "edges": false
+  },
+  {
+   "type": "cylinder",
+   "radius": 2,
+   "height": 2,
+   "at": [
+    265,
+    40,
+    60
+   ],
+   "color": "#2b2d30"
+  }
+ ]
+}

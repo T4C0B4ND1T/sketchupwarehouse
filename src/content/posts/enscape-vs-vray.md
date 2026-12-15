@@ -27,11 +27,8 @@ sources:
 imageQuery: two rendered interior images compared on desk
 cover:
   src: ./images/enscape-vs-vray.jpg
-  alt: Bright workspace featuring a computer, wooden desk, and natural light through blinds.
-  credit: Yusuf P
-  creditUrl: https://www.pexels.com/photo/window-near-a-table-11163174/
-  pexelsId: 11163174
-  kind: photo
+  alt: "The same SketchUp living room twice: a plain white model, and a rendered version with materials, a window and a spotlight"
+  kind: render
 ---
 
 Pick Enscape if you want to see your SketchUp model lit and textured while you keep designing, with very little setup. Pick V-Ray if you need fine control over lighting, materials and output, and you are willing to spend time on settings and wait for final images. Many studios use both, and Chaos now makes that easy.
