@@ -205,7 +205,8 @@
       "title": "Grasshopper and SketchUp: Getting Parametric Designs into Your Model",
       "keyword": "grasshopper sketchup",
       "angle": "How Grasshopper geometry gets into SketchUp (Rhino export, Speckle and other connectors), keeping it editable, when to model parametrically in SketchUp instead.",
-      "slug": "grasshopper-and-sketchup-getting-parametric-designs-into-your-model"
+      "slug": "grasshopper-and-sketchup-getting-parametric-designs-into-your-model",
+      "post": "grasshopper-and-sketchup-getting-parametric-designs-into-your-model"
     },
     {
       "id": "how-to-model-stairs-in-sketchup",
