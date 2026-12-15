@@ -22,6 +22,13 @@ sources:
     url: https://design8.com/en/news/sketchup-2026-2-packed-with-new-possibilities/
   - title: When will SketchUp 2027 be released? (SketchUp Community)
     url: https://forums.sketchup.com/t/when-will-sketchup-2027-be-released/350044
+cover:
+  src: ./images/sketchup-migrate-extensions-and-preferences-update-without-pain.jpg
+  alt: Confident businesswoman working remotely on a laptop in a modern office setting.
+  credit: Antoni Shkraba
+  creditUrl: https://www.pexels.com/photo/female-professional-using-laptop-5292255/
+  pexelsId: 5292255
+  kind: photo
 ---
 
 SketchUp 2026.2 changed one small but useful thing for anyone who installs new versions: the Migrate Extensions tool no longer needs a restart, and your extensions appear in your workspace in the same positions as before. If you update every year, this is the part of the process that used to eat an afternoon. This article walks through the full migration so your new install feels like your old one.
