@@ -1,0 +1,177 @@
+{
+ "alt": "A SketchUp stud-framed exterior wall with a framed window opening, a header and a door opening, with the window selected in blue.",
+ "view": {
+  "azimuth": 28,
+  "elevation": 14,
+  "fov": 35,
+  "fill": 0.85
+ },
+ "axes": true,
+ "shadows": true,
+ "objects": [
+  {
+   "type": "box",
+   "size": [
+    168,
+    4,
+    1.5
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "color": "#b98a54"
+  },
+  {
+   "type": "box",
+   "size": [
+    168,
+    4,
+    1.5
+   ],
+   "at": [
+    0,
+    0,
+    94.5
+   ],
+   "color": "#b98a54"
+  },
+  {
+   "type": "box",
+   "size": [
+    168,
+    4,
+    1.5
+   ],
+   "at": [
+    0,
+    0,
+    96
+   ],
+   "color": "#b98a54"
+  },
+  {
+   "type": "box",
+   "size": [
+    1.5,
+    4,
+    93
+   ],
+   "at": [
+    0,
+    0,
+    1.5
+   ],
+   "color": "#b98a54",
+   "repeat": {
+    "count": 11,
+    "step": [
+     16,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "type": "box",
+   "size": [
+    1.5,
+    4,
+    93
+   ],
+   "at": [
+    166.5,
+    0,
+    1.5
+   ],
+   "color": "#b98a54"
+  },
+  {
+   "type": "box",
+   "size": [
+    36,
+    4,
+    3.5
+   ],
+   "at": [
+    40,
+    0,
+    64
+   ],
+   "color": "#b98a54"
+  },
+  {
+   "type": "box",
+   "size": [
+    36,
+    4,
+    1.5
+   ],
+   "at": [
+    40,
+    0,
+    28
+   ],
+   "color": "#b98a54"
+  },
+  {
+   "type": "box",
+   "size": [
+    36,
+    1,
+    36
+   ],
+   "at": [
+    40,
+    0.5,
+    28.5
+   ],
+   "color": "#9ec9e8",
+   "opacity": 0.5,
+   "selected": true
+  },
+  {
+   "type": "box",
+   "size": [
+    38,
+    4,
+    3.5
+   ],
+   "at": [
+    100,
+    0,
+    76
+   ],
+   "color": "#b98a54"
+  },
+  {
+   "type": "box",
+   "size": [
+    34,
+    1.5,
+    76
+   ],
+   "at": [
+    102,
+    1,
+    0
+   ],
+   "color": "#7a4b2a"
+  },
+  {
+   "type": "box",
+   "size": [
+    200,
+    120,
+    0.5
+   ],
+   "at": [
+    -16,
+    -40,
+    -0.5
+   ],
+   "color": "#d9d9d9"
+  }
+ ]
+}
