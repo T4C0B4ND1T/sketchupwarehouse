@@ -23,6 +23,13 @@ sources:
     url: https://forums.sketchup.com/t/important-upcoming-ruby-update/348793
   - title: Plugins not working in Sketchup 2027 – SketchUp Forums
     url: https://forums.sketchup.com/t/plugins-not-working-in-sketchup-2027/351106
+cover:
+  src: ./images/sketchup-plugins-not-working-after-an-update-how-to-fix-them.jpg
+  alt: Close-up of a computer screen displaying an authentication failed message.
+  credit: Markus Spiske
+  creditUrl: https://www.pexels.com/photo/laptop-screen-in-close-up-shot-8247921/
+  pexelsId: 8247921
+  kind: photo
 ---
 
 Most plugins that break after a SketchUp update fall into three groups: the extension is out of date, it was copied over badly, or SketchUp is blocking it. Work through the fixes below in order, because the first three take minutes and cost nothing. If an extension still fails after a clean reinstall, the problem is almost certainly the developer's code, and the only real fix is an update from them.
