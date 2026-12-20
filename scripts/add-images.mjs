@@ -25,7 +25,9 @@ const dryRun = process.argv.includes('--dry-run');
 
 // Stock clichés that made every cover look the same. A photo whose
 // description mentions one is skipped unless the search asked for it.
-const CLICHES = ['hard hat', 'helmet', 'safety gear', 'blueprint', 'floor plan', 'construction worker', 'engineer'];
+const CLICHES = ['hard hat', 'helmet', 'safety gear', 'blueprint', 'floor plan', 'construction worker', 'engineer',
+  // Off-topic brands and situations that came up for software searches.
+  'chatgpt', 'unemploy', 'fired', 'layoff', 'jobless'];
 // Pexels ranks loosely, so a specific search can still return a generic desk
 // shot. Require the photo's description to share at least two words with the
 // search (compared on their first 5 letters, so "rendered" matches "render").
