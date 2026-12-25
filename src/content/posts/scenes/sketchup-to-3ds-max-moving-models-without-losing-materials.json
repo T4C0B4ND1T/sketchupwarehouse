@@ -1,0 +1,156 @@
+{
+ "alt": "A SketchUp chair with a wooden seat and grey frame, beside a row of three material swatch cubes joined by a dashed line",
+ "view": {
+  "azimuth": 30,
+  "elevation": 18,
+  "fov": 35,
+  "fill": 0.85
+ },
+ "axes": false,
+ "shadows": true,
+ "objects": [
+  {
+   "type": "box",
+   "size": [
+    18,
+    18,
+    2
+   ],
+   "at": [
+    0,
+    0,
+    17
+   ],
+   "color": "#b98a58"
+  },
+  {
+   "type": "box",
+   "size": [
+    2,
+    2,
+    17
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "color": "#555555"
+  },
+  {
+   "type": "box",
+   "size": [
+    2,
+    2,
+    17
+   ],
+   "at": [
+    16,
+    0,
+    0
+   ],
+   "color": "#555555"
+  },
+  {
+   "type": "box",
+   "size": [
+    2,
+    2,
+    17
+   ],
+   "at": [
+    0,
+    16,
+    0
+   ],
+   "color": "#555555"
+  },
+  {
+   "type": "box",
+   "size": [
+    2,
+    2,
+    17
+   ],
+   "at": [
+    16,
+    16,
+    0
+   ],
+   "color": "#555555"
+  },
+  {
+   "type": "box",
+   "size": [
+    18,
+    2,
+    20
+   ],
+   "at": [
+    0,
+    16,
+    19
+   ],
+   "color": "#b98a58"
+  },
+  {
+   "type": "box",
+   "size": [
+    10,
+    10,
+    10
+   ],
+   "at": [
+    45,
+    0,
+    0
+   ],
+   "color": "#b98a58"
+  },
+  {
+   "type": "box",
+   "size": [
+    10,
+    10,
+    10
+   ],
+   "at": [
+    60,
+    0,
+    0
+   ],
+   "color": "#9aa3ab"
+  },
+  {
+   "type": "box",
+   "size": [
+    10,
+    10,
+    10
+   ],
+   "at": [
+    75,
+    0,
+    0
+   ],
+   "color": "#ffffff"
+  },
+  {
+   "type": "line",
+   "points": [
+    [
+     20,
+     9,
+     10
+    ],
+    [
+     45,
+     5,
+     10
+    ]
+   ],
+   "dashed": true,
+   "width": 2
+  }
+ ]
+}
