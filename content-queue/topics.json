@@ -518,7 +518,8 @@
       "keyword": "sketchup match photo",
       "angle": "Step by step with pitfalls.",
       "slug": "sketchup-match-photo",
-      "beat": "build-along"
+      "beat": "build-along",
+      "post": "sketchup-match-photo"
     },
     {
       "id": "generate-report-in-sketchup-schedules-and-quantities-from-components",
