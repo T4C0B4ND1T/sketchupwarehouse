@@ -776,7 +776,8 @@
       "keyword": "free rendering sketchup",
       "angle": "Free tiers and free renderers, limits.",
       "slug": "free-rendering-sketchup",
-      "beat": "head-to-head"
+      "beat": "head-to-head",
+      "post": "free-rendering-sketchup"
     },
     {
       "id": "sketchup-interior-rendering-lighting",
