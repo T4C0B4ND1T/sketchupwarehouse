@@ -1,0 +1,172 @@
+{
+ "alt": "A red toolbox with an open tray on a SketchUp ground plane, holding a wrench, a screwdriver and a hammer laid out beside it",
+ "view": {
+  "azimuth": 30,
+  "elevation": 24,
+  "fov": 35,
+  "fill": 0.85
+ },
+ "axes": false,
+ "shadows": true,
+ "objects": [
+  {
+   "type": "box",
+   "size": [
+    30,
+    12,
+    10
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "color": "#c0392b"
+  },
+  {
+   "type": "box",
+   "size": [
+    28,
+    10,
+    1
+   ],
+   "at": [
+    1,
+    1,
+    10
+   ],
+   "color": "#e8e8e8"
+  },
+  {
+   "type": "box",
+   "size": [
+    30,
+    1,
+    4
+   ],
+   "at": [
+    0,
+    0,
+    10
+   ],
+   "color": "#c0392b"
+  },
+  {
+   "type": "box",
+   "size": [
+    30,
+    1,
+    4
+   ],
+   "at": [
+    0,
+    11,
+    10
+   ],
+   "color": "#c0392b"
+  },
+  {
+   "type": "box",
+   "size": [
+    1,
+    10,
+    4
+   ],
+   "at": [
+    0,
+    1,
+    10
+   ],
+   "color": "#c0392b"
+  },
+  {
+   "type": "box",
+   "size": [
+    1,
+    10,
+    4
+   ],
+   "at": [
+    29,
+    1,
+    10
+   ],
+   "color": "#c0392b"
+  },
+  {
+   "type": "cylinder",
+   "radius": 1,
+   "height": 10,
+   "at": [
+    -4,
+    -6,
+    11
+   ],
+   "axis": "x",
+   "color": "#7f8c8d"
+  },
+  {
+   "type": "box",
+   "size": [
+    12,
+    2,
+    1
+   ],
+   "at": [
+    4,
+    -14,
+    0
+   ],
+   "color": "#7f8c8d"
+  },
+  {
+   "type": "cylinder",
+   "radius": 1.2,
+   "height": 14,
+   "at": [
+    6,
+    -8,
+    1.2
+   ],
+   "axis": "x",
+   "color": "#3a3a3a"
+  },
+  {
+   "type": "cylinder",
+   "radius": 1.5,
+   "height": 12,
+   "at": [
+    8,
+    -20,
+    1.5
+   ],
+   "axis": "x",
+   "color": "#a0522d"
+  },
+  {
+   "type": "box",
+   "size": [
+    6,
+    3,
+    3
+   ],
+   "at": [
+    20,
+    -21.5,
+    0
+   ],
+   "color": "#7f8c8d"
+  },
+  {
+   "type": "cylinder",
+   "radius": 2,
+   "height": 3,
+   "at": [
+    14,
+    -28,
+    0
+   ],
+   "color": "#7f8c8d"
+  }
+ ]
+}
